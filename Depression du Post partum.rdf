@@ -1,0 +1,1811 @@
+<rdf:RDF
+ xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+ xmlns:z="http://www.zotero.org/namespaces/export#"
+ xmlns:dcterms="http://purl.org/dc/terms/"
+ xmlns:bib="http://purl.org/net/biblio#"
+ xmlns:foaf="http://xmlns.com/foaf/0.1/"
+ xmlns:dc="http://purl.org/dc/elements/1.1/"
+ xmlns:prism="http://prismstandard.org/namespaces/1.2/basic/"
+ xmlns:link="http://purl.org/rss/1.0/modules/link/">
+    <bib:Article rdf:about="http://link.springer.com/10.1007/s00737-017-0719-8">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1434-1816,%201435-1102"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Pingo</foaf:surname>
+                        <foaf:givenName>Janine</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Van Den Heuvel</foaf:surname>
+                        <foaf:givenName>Leigh L</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Vythylingum</foaf:surname>
+                        <foaf:givenName>Bavinisha</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Seedat</foaf:surname>
+                        <foaf:givenName>Soraya</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Probable postpartum hypomania and depression in a South African cohort</dc:title>
+        <dc:date>2017</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>http://link.springer.com/10.1007/s00737-017-0719-8</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 08:57:39</dcterms:dateSubmitted>
+        <bib:pages>427-437</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1434-1816,%201435-1102">
+        <prism:volume>20</prism:volume>
+        <dc:title>Archives of Women's Mental Health</dc:title>
+        <dc:identifier>DOI 10.1007/s00737-017-0719-8</dc:identifier>
+        <prism:number>3</prism:number>
+        <dcterms:alternative>Arch Womens Ment Health</dcterms:alternative>
+        <dc:identifier>ISSN 1434-1816, 1435-1102</dc:identifier>
+    </bib:Journal>
+    <bib:Article rdf:about="https://www.tandfonline.com/doi/full/10.1080/09540121.2018.1455960">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0954-0121,%201360-0451"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Peltzer</foaf:surname>
+                        <foaf:givenName>Karl</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Rodriguez</foaf:surname>
+                        <foaf:givenName>Violeta J</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Lee</foaf:surname>
+                        <foaf:givenName>Tae Kyoung</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Jones</foaf:surname>
+                        <foaf:givenName>Deborah</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_6794"/>
+        <dc:title>Prevalence of prenatal and postpartum depression and associated factors among HIV-infected women in public primary care in rural South Africa: a longitudinal study</dc:title>
+        <dc:date>2018</dc:date>
+        <z:language>en</z:language>
+        <z:shortTitle>Prevalence of prenatal and postpartum depression and associated factors among HIV-infected women in public primary care in rural South Africa</z:shortTitle>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.tandfonline.com/doi/full/10.1080/09540121.2018.1455960</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 09:00:43</dcterms:dateSubmitted>
+        <bib:pages>1372-1379</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0954-0121,%201360-0451">
+        <prism:volume>30</prism:volume>
+        <dc:title>AIDS Care</dc:title>
+        <dc:identifier>DOI 10.1080/09540121.2018.1455960</dc:identifier>
+        <prism:number>11</prism:number>
+        <dcterms:alternative>AIDS Care</dcterms:alternative>
+        <dc:identifier>ISSN 0954-0121, 1360-0451</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_6794">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Version acceptée</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://europepmc.org/articles/pmc6150830?pdf=render</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 09:00:53</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://linkinghub.elsevier.com/retrieve/pii/S0165032716322650">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:01650327"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Rogathi</foaf:surname>
+                        <foaf:givenName>Jane J.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Manongi</foaf:surname>
+                        <foaf:givenName>Rachael</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Mushi</foaf:surname>
+                        <foaf:givenName>Declare</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Rasch</foaf:surname>
+                        <foaf:givenName>Vibeke</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sigalla</foaf:surname>
+                        <foaf:givenName>Geofrey N.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Gammeltoft</foaf:surname>
+                        <foaf:givenName>Tine</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Meyrowitsch</foaf:surname>
+                        <foaf:givenName>Dan W.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Postpartum depression among women who have experienced intimate partner violence: A prospective cohort study at Moshi, Tanzania</dc:title>
+        <dc:date>08/2017</dc:date>
+        <z:language>en</z:language>
+        <z:shortTitle>Postpartum depression among women who have experienced intimate partner violence</z:shortTitle>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://linkinghub.elsevier.com/retrieve/pii/S0165032716322650</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 09:01:31</dcterms:dateSubmitted>
+        <bib:pages>238-245</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:01650327">
+        <prism:volume>218</prism:volume>
+        <dc:title>Journal of Affective Disorders</dc:title>
+        <dc:identifier>DOI 10.1016/j.jad.2017.04.063</dc:identifier>
+        <dcterms:alternative>Journal of Affective Disorders</dcterms:alternative>
+        <dc:identifier>ISSN 01650327</dc:identifier>
+    </bib:Journal>
+    <bib:Article rdf:about="https://obgyn.onlinelibrary.wiley.com/doi/10.1002/ijgo.13124">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0020-7292,%201879-3479"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sefogah</foaf:surname>
+                        <foaf:givenName>Promise E.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Samba</foaf:surname>
+                        <foaf:givenName>Ali</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Mumuni</foaf:surname>
+                        <foaf:givenName>Kareem</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Kudzi</foaf:surname>
+                        <foaf:givenName>William</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Prevalence and key predictors of perinatal depression among postpartum women in Ghana</dc:title>
+        <dcterms:abstract>Abstract
+            
+              Objective
+              To determine the prevalence and key predictors of perinatal depression among women in Accra.
+            
+            
+              Method
+              
+                A two‐step hospital‐based cross‐sectional study from May to July 2016. Patient Health Questionnaire version 9 was administered to postpartum mothers, and those aged 18 years or older with scores above 5 who delivered at
+                LEKMA
+                , Ridge, and Korle Bu Hospitals were recruited. A modified Edinburgh Postnatal Depression Scale was used to assess depression at 2 weeks postpartum. Associations between perinatal depression and sociodemographic/obstetric variables were assessed by χ
+                2
+                and multivariate logistic regression.
+              
+            
+            
+              Results
+              
+                Among 1456 women screened, the prevalence of mental health disorders was 27.5% (400/1456). Of 350 women recruited, perinatal depression at 2 weeks postpartum was 8.6%, 31.6%, and 41.1% at
+                LEKMA
+                , Ridge, and Korle Bu, respectively. Mothers younger than 20 years and older than 35 years at Korle Bu had depression. Vaginal delivery increased the odds of perinatal depression at Ridge and Korle Bu. Blood transfusion was associated with depression at all three hospitals.
+              
+            
+            
+              Conclusion
+              Blood transfusion, but not other variables, was associated with perinatal depression at 2 weeks postpartum in Accra. Understanding the prevalence of perinatal depression and its associated risk factors in Ghana will aid policy decisions, planning, and clinical management.
+            
+          , 
+            Blood transfusion, but not other clinical or sociodemographic factors, was found to be associated with perinatal depression in Ghana.</dcterms:abstract>
+        <dc:date>05/2020</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://obgyn.onlinelibrary.wiley.com/doi/10.1002/ijgo.13124</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 09:03:03</dcterms:dateSubmitted>
+        <bib:pages>203-210</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0020-7292,%201879-3479">
+        <prism:volume>149</prism:volume>
+        <dc:title>International Journal of Gynecology &amp; Obstetrics</dc:title>
+        <dc:identifier>DOI 10.1002/ijgo.13124</dc:identifier>
+        <prism:number>2</prism:number>
+        <dcterms:alternative>Intl J Gynecology &amp; Obste</dcterms:alternative>
+        <dc:identifier>ISSN 0020-7292, 1879-3479</dc:identifier>
+    </bib:Journal>
+    <bib:Article rdf:about="https://bmcpregnancychildbirth.biomedcentral.com/articles/10.1186/s12884-019-2594-y">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1471-2393"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Shitu</foaf:surname>
+                        <foaf:givenName>Solomon</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Geda</foaf:surname>
+                        <foaf:givenName>Biftu</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Dheresa</foaf:surname>
+                        <foaf:givenName>Merga</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_6798"/>
+        <dc:title>Postpartum depression and associated factors among mothers who gave birth in the last twelve months in Ankesha district, Awi zone, North West Ethiopia</dc:title>
+        <dcterms:abstract>Abstract
+            
+              Background
+              Postpartum depression is the most common complication of childbearing age women and is a considerable public health problem. The transition into motherhood is a difficult period that involves significant changes in the psychological, social and physiological aspects, and has increased vulnerability for the development of mental illness. More than 1 in 10 pregnant women and 1 in 20 postnatal women in Ethiopia suffer from undetected depression.
+            
+            
+              Methods
+              
+                Community based cross sectional study was conducted among 596 postpartum mothers in Ankesha District, North West Ethiopia, from February 01 to March 2, 2018. One stage cluster sampling technique was employed to get the study participants. The objective was to assess the prevalence and associated factors of postpartum depression among mothers who gave birth in the last Twelve months in Ankesha District, Awi Zone, North West Ethiopia, 2018. The interviewer-administered questionnaire was used to collect data and Eden Burg Postpartum Depression Scale was used to assess postpartum depression with cutoff point ≥8. The data were entered into Epi data version 3.1 and exported to SPSS version 24 for analysis. All variables with
+                P
+                 &lt; 0.25 in the bivariate analysis were included in the final model and statistical significance was declared at
+                P
+                 &lt; 0.05.
+              
+            
+            
+              Result
+              In this study, a total of 596 study participants were involved making a response rate of 97.4%, the prevalence of postpartum depression was 23.7% with 95%CI: 20.3–27.2. From the participant mothers who are divorced/widowed/unmarried (AOR = 3.45 95%CI: 1.35–8.82), unwanted pregnancy (AOR = 1.95 95%CI: 1.14–3.33), unpreferred infant sex (AOR = 1.79 95%CI: 1.13–2.86), infant illness (AOR = 2.08 95%CI: 1.30–3.34) and low social support (AOR = 3.16 95% CI: 1.55–6.43) was independent predictors of postpartum depression.
+            
+            
+              Conclusion
+              Almost a quarter (23.7%) of women suffers from postpartum depression. Marital status, unwanted pregnancy, unwanted infant sex, infant illness, and low social support were independent predictors of postpartum depression. Therefore, integration of mental illness with maternal and child health care is important, information communication education and behavioral change communications on postpartum depression are better been given attention.</dcterms:abstract>
+        <dc:date>12/2019</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://bmcpregnancychildbirth.biomedcentral.com/articles/10.1186/s12884-019-2594-y</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 09:03:47</dcterms:dateSubmitted>
+        <bib:pages>435</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1471-2393">
+        <prism:volume>19</prism:volume>
+        <dc:title>BMC Pregnancy and Childbirth</dc:title>
+        <dc:identifier>DOI 10.1186/s12884-019-2594-y</dc:identifier>
+        <prism:number>1</prism:number>
+        <dcterms:alternative>BMC Pregnancy Childbirth</dcterms:alternative>
+        <dc:identifier>ISSN 1471-2393</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_6798">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Texte intégral</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://bmcpregnancychildbirth.biomedcentral.com/track/pdf/10.1186/s12884-019-2594-y</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 09:03:59</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.annualreviews.org/doi/10.1146/annurev-med-041217-011106">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0066-4219,%201545-326X"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Stewart</foaf:surname>
+                        <foaf:givenName>Donna E.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Vigod</foaf:surname>
+                        <foaf:givenName>Simone N.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Postpartum Depression: Pathophysiology, Treatment, and Emerging Therapeutics</dc:title>
+        <dcterms:abstract>Postpartum depression (PPD) is common, disabling, and treatable. The strongest risk factor is a history of mood or anxiety disorder, especially having active symptoms during pregnancy. As PPD is one of the most common complications of childbirth, it is vital to identify best treatments for optimal maternal, infant, and family outcomes. New understanding of PPD pathophysiology and emerging therapeutics offer the potential for new ways to add to current medications, somatic treatments, and evidence-based psychotherapy. The benefits and potential harms of treatment, including during breastfeeding, are presented.</dcterms:abstract>
+        <dc:date>2019-01-27</dc:date>
+        <z:language>en</z:language>
+        <z:shortTitle>Postpartum Depression</z:shortTitle>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.annualreviews.org/doi/10.1146/annurev-med-041217-011106</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 09:06:26</dcterms:dateSubmitted>
+        <bib:pages>183-196</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0066-4219,%201545-326X">
+        <prism:volume>70</prism:volume>
+        <dc:title>Annual Review of Medicine</dc:title>
+        <dc:identifier>DOI 10.1146/annurev-med-041217-011106</dc:identifier>
+        <prism:number>1</prism:number>
+        <dcterms:alternative>Annu. Rev. Med.</dcterms:alternative>
+        <dc:identifier>ISSN 0066-4219, 1545-326X</dc:identifier>
+    </bib:Journal>
+    <bib:Article rdf:about="https://bmcpregnancychildbirth.biomedcentral.com/articles/10.1186/s12884-018-2072-y">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>18</prism:volume>
+                <dc:title>BMC Pregnancy and Childbirth</dc:title>
+                <dc:identifier>DOI 10.1186/s12884-018-2072-y</dc:identifier>
+                <prism:number>1</prism:number>
+                <dcterms:alternative>BMC Pregnancy Childbirth</dcterms:alternative>
+                <dc:identifier>ISSN 1471-2393</dc:identifier>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Toru</foaf:surname>
+                        <foaf:givenName>Tigistu</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Chemir</foaf:surname>
+                        <foaf:givenName>Fantaye</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Anand</foaf:surname>
+                        <foaf:givenName>Susan</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_6801"/>
+        <dc:title>Magnitude of postpartum depression and associated factors among women in Mizan Aman town, Bench Maji zone, Southwest Ethiopia</dc:title>
+        <dc:date>12/2018</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://bmcpregnancychildbirth.biomedcentral.com/articles/10.1186/s12884-018-2072-y</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 09:08:09</dcterms:dateSubmitted>
+        <bib:pages>442</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_6801">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Texte intégral</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://bmcpregnancychildbirth.biomedcentral.com/track/pdf/10.1186/s12884-018-2072-y</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 09:08:20</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://bmcpregnancychildbirth.biomedcentral.com/articles/10.1186/s12884-020-02873-4">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>20</prism:volume>
+                <dc:title>BMC Pregnancy and Childbirth</dc:title>
+                <dc:identifier>DOI 10.1186/s12884-020-02873-4</dc:identifier>
+                <prism:number>1</prism:number>
+                <dcterms:alternative>BMC Pregnancy Childbirth</dcterms:alternative>
+                <dc:identifier>ISSN 1471-2393</dc:identifier>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Wubetu</foaf:surname>
+                        <foaf:givenName>Abate Dargie</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Engidaw</foaf:surname>
+                        <foaf:givenName>Nigus Alemnew</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Gizachew</foaf:surname>
+                        <foaf:givenName>Kefyalew Dagne</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_6803"/>
+        <dc:title>Prevalence of postpartum depression and associated factors among postnatal care attendees in Debre Berhan, Ethiopia, 2018</dc:title>
+        <dcterms:abstract>Abstract
+            
+              Background
+              Postpartum depression explains various groups of depressive symptoms and syndromes that can take place during the first 6 weeks following birth. The postpartum period is a critical time where both mild and severe mood disorders can occur. The familiar forms are baby blues and postpartum depression. Understanding the prevalence and associated factors of postpartum depression is mandatory for early detection and treatment.
+            
+            
+              Methods
+              
+                Institution based cross-sectional study was conducted from 1st May to June 30, 2018. The study participants were eligible women who came to Debre Berhan referral hospital and health centers for postnatal care and vaccination service. The Edinburgh postnatal depression scale was used to assess postpartum depression. A systematic random sampling technique was used to collect the data after determining the skip fraction (k = 2). The collected data were coded and entered into Epi-info version 7 and transported to SPSS version 20 for analysis. Both bivariate and multivariate binary logistic regression were done to identify associated factors. During bivariate analysis, variables with
+                p
+                -value &lt; 0.05 were included in multivariate analysis. Odds ratios and their 95% confidence intervals were computed and variables with p-value less than 0.05 were considered to declare significantly associated factors (multivariate analysis).
+              
+            
+            
+              Results
+              A total of 308 mothers who attended postpartum care we're included, which was a 100% response rate. The prevalence of postpartum depression was found to be 15.6% (95%CI = 11.7, 19.8). Being widowed/widower, having poor social support, having a current hospitalized child, and experienced a death of family member or close relative were significantly associated with postpartum depression.
+            
+            
+              Conclusions
+              The prevalence of postpartum depression was lower than most studies done in different areas. Major life events and traumas are associated with an increased risk of postpartum depression. Health professionals should be aware of the mother’s circumstances during the puerperium, they should initiate support to reduce the risk of depression in the postpartum period. Health care professionals working postpartum care clinics should give special attention to mothers who are widowed/widower, have poor social support, have a current hospitalized children, and experienced a death of family member or close relative.</dcterms:abstract>
+        <dc:date>12/2020</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://bmcpregnancychildbirth.biomedcentral.com/articles/10.1186/s12884-020-02873-4</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 09:10:20</dcterms:dateSubmitted>
+        <bib:pages>189</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_6803">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Texte intégral</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://bmcpregnancychildbirth.biomedcentral.com/track/pdf/10.1186/s12884-020-02873-4</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 09:10:30</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.nature.com/articles/s41586-019-1200-9">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0028-0836,%201476-4687"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Dwyer-Lindgren</foaf:surname>
+                        <foaf:givenName>Laura</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Cork</foaf:surname>
+                        <foaf:givenName>Michael A.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sligar</foaf:surname>
+                        <foaf:givenName>Amber</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Steuben</foaf:surname>
+                        <foaf:givenName>Krista M.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Wilson</foaf:surname>
+                        <foaf:givenName>Kate F.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Provost</foaf:surname>
+                        <foaf:givenName>Naomi R.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Mayala</foaf:surname>
+                        <foaf:givenName>Benjamin K.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>VanderHeide</foaf:surname>
+                        <foaf:givenName>John D.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Collison</foaf:surname>
+                        <foaf:givenName>Michael L.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Hall</foaf:surname>
+                        <foaf:givenName>Jason B.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Biehl</foaf:surname>
+                        <foaf:givenName>Molly H.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Carter</foaf:surname>
+                        <foaf:givenName>Austin</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Frank</foaf:surname>
+                        <foaf:givenName>Tahvi</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Douwes-Schultz</foaf:surname>
+                        <foaf:givenName>Dirk</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Burstein</foaf:surname>
+                        <foaf:givenName>Roy</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Casey</foaf:surname>
+                        <foaf:givenName>Daniel C.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Deshpande</foaf:surname>
+                        <foaf:givenName>Aniruddha</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Earl</foaf:surname>
+                        <foaf:givenName>Lucas</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>El Bcheraoui</foaf:surname>
+                        <foaf:givenName>Charbel</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Farag</foaf:surname>
+                        <foaf:givenName>Tamer H.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Henry</foaf:surname>
+                        <foaf:givenName>Nathaniel J.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Kinyoki</foaf:surname>
+                        <foaf:givenName>Damaris</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Marczak</foaf:surname>
+                        <foaf:givenName>Laurie B.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Nixon</foaf:surname>
+                        <foaf:givenName>Molly R.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Osgood-Zimmerman</foaf:surname>
+                        <foaf:givenName>Aaron</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Pigott</foaf:surname>
+                        <foaf:givenName>David</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Reiner</foaf:surname>
+                        <foaf:givenName>Robert C.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Ross</foaf:surname>
+                        <foaf:givenName>Jennifer M.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Schaeffer</foaf:surname>
+                        <foaf:givenName>Lauren E.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Smith</foaf:surname>
+                        <foaf:givenName>David L.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Davis Weaver</foaf:surname>
+                        <foaf:givenName>Nicole</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Wiens</foaf:surname>
+                        <foaf:givenName>Kirsten E.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Eaton</foaf:surname>
+                        <foaf:givenName>Jeffrey W.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Justman</foaf:surname>
+                        <foaf:givenName>Jessica E.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Opio</foaf:surname>
+                        <foaf:givenName>Alex</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sartorius</foaf:surname>
+                        <foaf:givenName>Benn</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Tanser</foaf:surname>
+                        <foaf:givenName>Frank</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Wabiri</foaf:surname>
+                        <foaf:givenName>Njeri</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Piot</foaf:surname>
+                        <foaf:givenName>Peter</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Murray</foaf:surname>
+                        <foaf:givenName>Christopher J. L.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Hay</foaf:surname>
+                        <foaf:givenName>Simon I.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_6805"/>
+        <dc:title>Mapping HIV prevalence in sub-Saharan Africa between 2000 and 2017</dc:title>
+        <dc:date>6/2019</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.nature.com/articles/s41586-019-1200-9</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 09:15:52</dcterms:dateSubmitted>
+        <bib:pages>189-193</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0028-0836,%201476-4687">
+        <prism:volume>570</prism:volume>
+        <dc:title>Nature</dc:title>
+        <dc:identifier>DOI 10.1038/s41586-019-1200-9</dc:identifier>
+        <prism:number>7760</prism:number>
+        <dcterms:alternative>Nature</dcterms:alternative>
+        <dc:identifier>ISSN 0028-0836, 1476-4687</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_6805">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Texte intégral</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.nature.com/articles/s41586-019-1200-9.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 09:24:27</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_6806">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:2158-3188"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Wang</foaf:surname>
+                        <foaf:givenName>Ziyi</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Liu</foaf:surname>
+                        <foaf:givenName>Jiaye</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Shuai</foaf:surname>
+                        <foaf:givenName>Huan</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Cai</foaf:surname>
+                        <foaf:givenName>Zhongxiang</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Fu</foaf:surname>
+                        <foaf:givenName>Xia</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Liu</foaf:surname>
+                        <foaf:givenName>Yang</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Xiao</foaf:surname>
+                        <foaf:givenName>Xiong</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Zhang</foaf:surname>
+                        <foaf:givenName>Wenhao</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Krabbendam</foaf:surname>
+                        <foaf:givenName>Elise</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Liu</foaf:surname>
+                        <foaf:givenName>Shuo</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Liu</foaf:surname>
+                        <foaf:givenName>Zhongchun</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Li</foaf:surname>
+                        <foaf:givenName>Zhihui</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Yang</foaf:surname>
+                        <foaf:givenName>Bing Xiang</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_6807"/>
+        <link:link rdf:resource="#item_6808"/>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Depression</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Female</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Humans</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Pregnancy</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Prevalence</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Child</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Infant</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Postpartum Period</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Social Support</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Depression, Postpartum</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Mapping global prevalence of depression among postpartum women</dc:title>
+        <dcterms:abstract>Postpartum depression (PPD) is the most common psychological condition following childbirth, and may have a detrimental effect on the social and cognitive health of spouses, infants, and children. The aim of this study was to complete a comprehensive overview of the current literature on the global epidemiology of PPD. A total of 565 studies from 80 different countries or regions were included in the final analysis. Postpartum depression was found in 17.22% (95% CI 16.00-18.51) of the world's population. Meta-regression analysis showed that study size, country or region development, and country or region income were the causes of heterogeneity. Multivariable meta-regression analysis found that study size and country or area development were the most important predictors. Varied prevalence rates were noted in geographic regions with the highest rate found in Southern Africa (39.96%). Of interested was a significantly lower rate of PPD in developed countries or high-income countries or areas. Furthermore, the findings showed that there was a substantial difference in rates of PPD when marital status, educational level, social support, spouse care, violence, gestational age, breast feeding, child mortality, pregnancy plan, financial difficulties, partnership, life stress, smoking, alcohol intake, and living conditions were considered in the pooled estimates. Our results indicated that one out of every five women experiences PPD which is linked to income and geographic development. It is triggered by a variety of causes that necessitate the attention and committed intervention of primary care providers, clinicians, health authorities, and the general population.</dcterms:abstract>
+        <dc:date>2021-10-20</dc:date>
+        <z:language>eng</z:language>
+        <z:libraryCatalog>PubMed</z:libraryCatalog>
+        <bib:pages>543</bib:pages>
+        <z:PMID>34671011</z:PMID>
+        <z:PMCID>PMC8528847</z:PMCID>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:2158-3188">
+        <prism:volume>11</prism:volume>
+        <dc:title>Translational Psychiatry</dc:title>
+        <dc:identifier>DOI 10.1038/s41398-021-01663-6</dc:identifier>
+        <prism:number>1</prism:number>
+        <dcterms:alternative>Transl Psychiatry</dcterms:alternative>
+        <dc:identifier>ISSN 2158-3188</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_6807">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PubMed entry</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://www.ncbi.nlm.nih.gov/pubmed/34671011</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 09:26:07</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_6808">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Texte intégral</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.nature.com/articles/s41398-021-01663-6.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 09:31:25</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_6809">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1179-1411"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Khalifa</foaf:surname>
+                        <foaf:givenName>Dina Sami</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Glavin</foaf:surname>
+                        <foaf:givenName>Kari</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Bjertness</foaf:surname>
+                        <foaf:givenName>Espen</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Lien</foaf:surname>
+                        <foaf:givenName>Lars</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_6811"/>
+        <link:link rdf:resource="#item_6810"/>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Epidemiology</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>developing countries</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Edinburgh Postnatal Depression Scale</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Sensitivity</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>specificity</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Sudan</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Postnatal depression among Sudanese women: prevalence and validation of the Edinburgh Postnatal Depression Scale at 3 months postpartum</dc:title>
+        <dcterms:abstract>PURPOSE: Postnatal depression (PND) rates in low-resource countries have reached levels between 4.9% and 59%. Maternal mental health has not been researched in Sudan, and there are no existing statistics on prevalence or significant risk factors for PND. Consequently, no screening test has been validated to screen for PND at the primary health care level. This study investigates the 3 months prevalence of PND and validates the Edinburgh Postnatal Depression Scale (EPDS) against the Mini-International Neuropsychiatric Interview (MINI).
+METHODOLOGY: Pregnant Sudanese women in the second and third trimesters were recruited to the study during routine antenatal care visits in two major maternity hospitals in Khartoum state. They were screened for PND at 3 months postpartum using the EPDS. Test positive women were matched with test negative women according to nearest date of birth. A clinical psychologist verified their depression status using the MINI.
+RESULTS: The follow-up rate was 79%. At a cutoff point of ≥12, the 3 months prevalence of PND was 9.2%. The sensitivity and specificity of the EPDS were 89% and 82%, respectively. The EPDS and MINI showed a strong positive relationship (odds ratio =36). The positive predictive value and negative predictive value, using this study's prevalence, were 33% and 98.7%, respectively. The receiver operator characteristic analysis showed an area under the curve of 0.89. The cut-off point ≥12 was the most acceptable point as it had the lowest number needed to diagnose (1.4) and a false-positive rate of 18%.
+CONCLUSION: The EPDS is a valid tool for screening for PND on a Sudanese population. It was accepted, easily administered, and understood by postnatal women. Health care personnel, especially village midwives, should be trained on screening and referral of depressed women for clinical evaluation and management. Due to limited resources available in Sudan, shorter screening tests need to be validated in the future.</dcterms:abstract>
+        <dc:date>2015</dc:date>
+        <z:language>eng</z:language>
+        <z:shortTitle>Postnatal depression among Sudanese women</z:shortTitle>
+        <z:libraryCatalog>PubMed</z:libraryCatalog>
+        <bib:pages>677-684</bib:pages>
+        <z:PMID>26185471</z:PMID>
+        <z:PMCID>PMC4501244</z:PMCID>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1179-1411">
+        <prism:volume>7</prism:volume>
+        <dc:title>International Journal of Women's Health</dc:title>
+        <dc:identifier>DOI 10.2147/IJWH.S81401</dc:identifier>
+        <prism:number>1</prism:number>
+        <dcterms:alternative>Int J Womens Health</dcterms:alternative>
+        <dc:identifier>ISSN 1179-1411</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_6811">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.dovepress.com/article/download/22522</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 10:06:43</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_6810">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PubMed entry</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://www.ncbi.nlm.nih.gov/pubmed/26185471</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 10:06:24</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://research.manchester.ac.uk/en/publications/prevalence-of-common-mental-disorders-and-its-association-with-li/">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:2158-2440"/>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>Sage Publications Ltd</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Husain</foaf:surname>
+                        <foaf:givenName>Nusrat</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Mukherjee</foaf:surname>
+                        <foaf:givenName>Ipshita</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Notiar</foaf:surname>
+                        <foaf:givenName>Amber</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Alavi</foaf:surname>
+                        <foaf:givenName>Zahir</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Tomenson</foaf:surname>
+                        <foaf:givenName>Barbara</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Hawa</foaf:surname>
+                        <foaf:givenName>Florence</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Malik</foaf:surname>
+                        <foaf:givenName>Abid</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Ahmed</foaf:surname>
+                        <foaf:givenName>Aabid</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Chaudhry</foaf:surname>
+                        <foaf:givenName>Nasim</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_6813"/>
+        <dc:title>Prevalence of Common Mental Disorders and its Association with Life Events and Social Support in Mothers Attending a Well-Child Clinic: Findings from Mombasa, Kenya</dc:title>
+        <dc:date>2016/12/01</dc:date>
+        <z:language>English</z:language>
+        <z:shortTitle>Prevalence of Common Mental Disorders and its Association with Life Events and Social Support in Mothers Attending a Well-Child Clinic</z:shortTitle>
+        <z:libraryCatalog>research.manchester.ac.uk</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://research.manchester.ac.uk/en/publications/prevalence-of-common-mental-disorders-and-its-association-with-li/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 10:14:40</dcterms:dateSubmitted>
+        <bib:pages>9</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:2158-2440">
+        <prism:volume>6</prism:volume>
+        <dc:title>SAGE Open</dc:title>
+        <dc:identifier>DOI 10.1177/2158244016677324</dc:identifier>
+        <prism:number>4</prism:number>
+        <dc:identifier>ISSN 2158-2440</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_6813">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Texte intégral</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://journals.sagepub.com/doi/pdf/10.1177/2158244016677324</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 10:14:45</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_6814">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>5</prism:volume>
+                <dc:title>International Journal of Women's Health</dc:title>
+                <dc:identifier>DOI 10.2147/IJWH.S51436</dc:identifier>
+                <dcterms:alternative>Int J Womens Health</dcterms:alternative>
+                <dc:identifier>ISSN 1179-1411</dc:identifier>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Mathisen</foaf:surname>
+                        <foaf:givenName>Siv Elin</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Glavin</foaf:surname>
+                        <foaf:givenName>Kari</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Lien</foaf:surname>
+                        <foaf:givenName>Lars</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Lagerløv</foaf:surname>
+                        <foaf:givenName>Per</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_6816"/>
+        <link:link rdf:resource="#item_6815"/>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>breast-feeding</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>cesarean section</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>perinatal complications</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>postpartum depression</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Prevalence and risk factors for postpartum depressive symptoms in Argentina: a cross-sectional study</dc:title>
+        <dcterms:abstract>INTRODUCTION: Postpartum depression is a prevalent disorder with negative consequences for women, infants, and the family as a whole. Most studies of this disorder have been conducted in Western countries, and studies from developing countries are few. In this paper, we report the first - as far as we are aware - study of the prevalence and risk factors associated with postpartum depressive symptoms in Argentina.
+MATERIALS AND METHODS: The study participants were 86 women attending 6 week checkups, (range 4-12 weeks) postpartum at a private health care center in the metropolitan area of Buenos Aires. The women completed the Edinburgh Postnatal Depression Scale (EPDS) and a questionnaire collecting demographic and obstetric data. Data were described as proportions (percentages). Differences between proportions were assessed with chi-squared tests. To control for possible confounders, we fitted bivariate logistic regression models in which the dependent variable was an EPDS sum score of &lt;10 versus a score of ≥10.
+RESULTS: We found a high prevalence of depressive symptoms. A total of 32 women (37.2%) had an EPDS score of ≥10, 16 (18.6%) had a score between 10 and 12, and 16 (18.6%) had a score of ≥13. In our sample, an EPDS score of ≥10 was significantly associated with multiparity (odds ratio [OR] =3.58; 95% confidence interval [CI]: 1.13-11.30; P=0.030), pregnancy complications (OR =3.40; 95% CI: 1.03-11.26; P=0.045), labor complications (OR =11.43; 95% CI: 1.71-76.61; P=0.012), cesarean section (OR =4.19; 95% CI: 1.10-16.01; P=0.036), and incomplete breast-feeding (OR =5.00; 95% CI: 1.42-17.54; P=0.012).
+CONCLUSION: Our results indicate that postpartum depression may be prevalent in Argentina, and may be associated with incomplete breast-feeding, cesarean section, perinatal complications and multiparity. The prevalence and risk factors for postpartum depression has not been described previously and is a considerable health-related problem among women. Argentinian health professionals should be aware of the high prevalence rate and possible risk factors so that these women and families can be identified and receive adequate support and treatment.</dcterms:abstract>
+        <dc:date>2013</dc:date>
+        <z:language>eng</z:language>
+        <z:shortTitle>Prevalence and risk factors for postpartum depressive symptoms in Argentina</z:shortTitle>
+        <z:libraryCatalog>PubMed</z:libraryCatalog>
+        <bib:pages>787-793</bib:pages>
+        <z:PMID>24294009</z:PMID>
+        <z:PMCID>PMC3839840</z:PMCID>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_6816">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.dovepress.com/article/download/15051</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 10:15:58</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_6815">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PubMed entry</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://www.ncbi.nlm.nih.gov/pubmed/24294009</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 10:15:46</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.bohrium.com/paper-details/factors-affecting-the-occurrence-of-postpartum-depression-among-puerperal-women-in-sohag-city-egypt/813043305829892096-57216">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:2154-4751"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Salem</foaf:surname>
+                        <foaf:givenName>Mohammed N.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Thabet</foaf:surname>
+                        <foaf:givenName>Mohamed N.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Fouly</foaf:surname>
+                        <foaf:givenName>Howieda</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Abbas</foaf:surname>
+                        <foaf:givenName>Ahmed M.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>factors-affecting-the-occurrence-of-postpartum-depression-among-puerperal-women-in-sohag-city-egypt</dc:title>
+        <dcterms:abstract>Quickly grasp key insights from &quot;factors-affecting-the-occurrence-of-postpartum-depression-among-puerperal-women-in-sohag-city-egypt&quot;, published in Proceedings</dcterms:abstract>
+        <dc:date>2016/11/24</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>www.bohrium.com</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.bohrium.com/paper-details/factors-affecting-the-occurrence-of-postpartum-depression-among-puerperal-women-in-sohag-city-egypt/813043305829892096-57216</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 10:17:13</dcterms:dateSubmitted>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:2154-4751">
+        <dc:title>Proceedings in Obstetrics and Gynecology</dc:title>
+        <dc:identifier>DOI 10.17077/2154-4751.1328</dc:identifier>
+        <dc:identifier>ISSN 2154-4751</dc:identifier>
+    </bib:Journal>
+    <bib:Article rdf:about="#item_6818">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1944-7884"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Dow</foaf:surname>
+                        <foaf:givenName>Anna</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Dube</foaf:surname>
+                        <foaf:givenName>Queen</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Pence</foaf:surname>
+                        <foaf:givenName>Brian W.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Van Rie</foaf:surname>
+                        <foaf:givenName>Annelies</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_6819"/>
+        <link:link rdf:resource="#item_6820"/>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Adult</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Female</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Humans</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>HIV Infections</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Young Adult</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Prevalence</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Infant, Newborn</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Male</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Longitudinal Studies</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Cohort Studies</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Incidence</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Infant</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Malawi</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Depression, Postpartum</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Postpartum depression and HIV infection among women in Malawi</dc:title>
+        <dcterms:abstract>BACKGROUND: HIV-infected women face several risk factors related to postpartum depression (PPD). We aimed to describe the prevalence and cumulative incidence of PPD in the low-income setting of Malawi and to determine the association between maternal and infant HIV and PPD.
+METHODS: This longitudinal cohort study included 156 HIV-uninfected and 373 HIV-infected Malawian women enrolled 10-14 weeks after delivery who returned at 6, 9, 12, 15, and 18 months for follow-up visits. PPD was assessed at all visits. The prevalence of PPD at all visits was estimated using the Edinburgh Postnatal Depression Scale (EPDS). Association between PPD at 10-14 weeks and maternal and infant HIV status was assessed using log binomial regression. Cumulative incidence of PPD was assessed using Kaplan-Meier curves.
+RESULTS: Prevalence of PPD was highest (11%) at 10-14 weeks postpartum and decreased to 2.9% at 18 months. There was no association between maternal HIV status and PPD (prevalence ratio, 1.18; 95% confidence interval: 0.68 to 2.08). Among HIV-infected women, prevalence of PPD was higher among women whose infants had acquired HIV (prevalence ratio, 2.0; 95% confidence interval: 1.1 to 3.6). The cumulative probability of experiencing PPD over the first 12 months postpartum was estimated to be 33.5% for HIV-infected mothers with HIV-infected infants vs. 22.5% for HIV-infected mothers with uninfected infants and 23.2% for HIV-uninfected mothers.
+CONCLUSIONS: PPD prevalence did not differ between HIV-infected and -uninfected mothers but increased among women with an HIV-infected infant. Our findings suggest that it may be important to monitor PPD among women with HIV-infected infants.</dcterms:abstract>
+        <dc:date>2014-03-01</dc:date>
+        <z:language>eng</z:language>
+        <z:libraryCatalog>PubMed</z:libraryCatalog>
+        <bib:pages>359-365</bib:pages>
+        <z:PMID>24189149</z:PMID>
+        <z:PMCID>PMC4009700</z:PMCID>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1944-7884">
+        <prism:volume>65</prism:volume>
+        <dc:title>Journal of Acquired Immune Deficiency Syndromes (1999)</dc:title>
+        <dc:identifier>DOI 10.1097/QAI.0000000000000050</dc:identifier>
+        <prism:number>3</prism:number>
+        <dcterms:alternative>J Acquir Immune Defic Syndr</dcterms:alternative>
+        <dc:identifier>ISSN 1944-7884</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_6819">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PubMed entry</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://www.ncbi.nlm.nih.gov/pubmed/24189149</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 10:18:22</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_6820">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Version acceptée</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://europepmc.org/articles/pmc4009700?pdf=render</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 10:18:41</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.rmj.org.pk/?mno=189832">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0303-5212"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sadiq</foaf:surname>
+                        <foaf:givenName>Ghazala</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Shahzad</foaf:surname>
+                        <foaf:givenName>Zahra</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sadiq</foaf:surname>
+                        <foaf:givenName>Shahzad</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Prospective study on prevalence and risk factors of post natal depression in Rawalpindi/Islamabad, Pakistan</dc:title>
+        <dc:date>2016</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>rmj.org.pk</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://www.rmj.org.pk/?mno=189832</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 10:31:14</dcterms:dateSubmitted>
+        <bib:pages>64-64</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0303-5212">
+        <prism:volume>41</prism:volume>
+        <dc:title>Rawal Medical Journal</dc:title>
+        <prism:number>1</prism:number>
+        <dc:identifier>ISSN 0303-5212</dc:identifier>
+    </bib:Journal>
+    <bib:Article rdf:about="#item_6822">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1545-861X"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Centers for Disease Control and Prevention (CDC)</foaf:surname>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_6823"/>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Adult</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Female</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Humans</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Prevalence</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Risk Factors</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>United States</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Population Surveillance</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Depression, Postpartum</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Self Disclosure</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Prevalence of self-reported postpartum depressive symptoms--17 states, 2004-2005</dc:title>
+        <dcterms:abstract>Postpartum depression (PPD) affects 10%-15% of mothers within the first year after giving birth. Younger mothers and those experiencing partner-related stress or physical abuse might be more likely to develop PPD. CDC analyzed data from the Pregnancy Risk Assessment Monitoring System (PRAMS) for 2004-2005 (the most recent data available) to 1) assess the prevalence of self-reported postpartum depressive symptoms (PDS) among mothers by selected demographic characteristics and other possible risk factors for PDS and 2) determine factors that identify mothers most likely to develop PPD. This report summarizes the results of that analysis, which indicated that, during 2004-2005, the prevalence of self-reported PDS in 17 U.S. states ranged from 11.7% (Maine) to 20.4% (New Mexico). Younger women, those with lower educational attainment, and women who received Medicaid benefits for their delivery were more likely to report PDS. State and local health departments should evaluate the effectiveness of targeting mental health services to these mothers and incorporating messages about PPD into existing programs (e.g., domestic violence services) for women at higher risk.</dcterms:abstract>
+        <dc:date>2008-04-11</dc:date>
+        <z:language>eng</z:language>
+        <z:libraryCatalog>PubMed</z:libraryCatalog>
+        <bib:pages>361-366</bib:pages>
+        <z:PMID>18401329</z:PMID>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1545-861X">
+        <prism:volume>57</prism:volume>
+        <dc:title>MMWR. Morbidity and mortality weekly report</dc:title>
+        <prism:number>14</prism:number>
+        <dcterms:alternative>MMWR Morb Mortal Wkly Rep</dcterms:alternative>
+        <dc:identifier>ISSN 1545-861X</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_6823">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PubMed entry</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://www.ncbi.nlm.nih.gov/pubmed/18401329</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 10:55:49</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://njcmindia.com/index.php/file/article/view/1196">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:2229-6816"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>A</foaf:surname>
+                        <foaf:givenName>Suguna</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>R</foaf:surname>
+                        <foaf:givenName>Naveen</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>A</foaf:surname>
+                        <foaf:givenName>Surekha</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_6825"/>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>EPDS</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Postnatal depression</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>rural women</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>South India</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Postnatal Depression Among Women Attending a Rural Maternity Hospital in South India</dc:title>
+        <dcterms:abstract>Introduction: The Diagnostic and Statistical Manual of Mental Dis- orders (DSM) V defines Postpartum Depression (PND) as depres- sion with onset within 4 weeks of delivery, symptoms lasting for a minimum of two weeks, causing clinically significant impairment of functioning. PND has important implications for the welfare of the family and the development of the child. Objectives were to de- termine the prevalence of postnatal depression among women at- tending a rural maternity hospital in South India and to identify the risk factors determining postnatal depression.
+Methodology: This was a cross sectional study, at a rural maternity hospital near Bangalore. One hundred and eighty women were se- lected through consecutive sampling. The Edinburg Postnatal De- pression Scale (EPDS) was used administered to assess postnatal depression.
+Results: Prevalence of probable depression was found to be 18%. Risk factors found to be significantly associated with postnatal de- pression were high risk pregnancy, being unhappy with in-laws, low income of the family, mood swings and low mood during pregnancy.
+Conclusion: This study identified certain socio-demographic and obstetric risk factors for postnatal depressive symptoms in a rural community which helps to design intervention and preventive strategies for postpartum depression.</dcterms:abstract>
+        <dc:date>2015-09-30</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>njcmindia.com</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://njcmindia.com/index.php/file/article/view/1196</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 11:34:34</dcterms:dateSubmitted>
+        <dc:rights>Copyright (c) 2022</dc:rights>
+        <bib:pages>297-301</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:2229-6816">
+        <prism:volume>6</prism:volume>
+        <dc:title>National Journal of Community Medicine</dc:title>
+        <prism:number>03</prism:number>
+        <dc:identifier>ISSN 2229-6816</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_6825">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://njcmindia.com/index.php/file/article/download/1196/946</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 11:34:45</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://doaj.org/article/870d75205be94f51a48919b14dd24e1f">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:2423-5660,%202423-5660"/>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>Babol University of Medical Sciences</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Abdollahi</foaf:surname>
+                        <foaf:givenName>Fatemeh</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Zain</foaf:surname>
+                        <foaf:givenName>Azhar MD</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>The mode of delivery and some selected obstetric factors as predictors of post-partum depression</dc:title>
+        <dcterms:abstract>Contexte : Le problème mental ou émotionnel le plus répandu associé à l’accouchement est la dépression post-partum (DPP). Cette étude visait à déterminer les réactions psychologiques des femmes iraniennes à un accouchement difficile. Méthodes : Dans ce plan de cohorte prospective, le taux d’incidence et les prédicteurs obstétricaux associés de la DPP sur douze semaines post-partum ont été étudiés chez 1801 femmes enceintes non dépressives fréquentant des centres de santé primaire (PHC) de la province de Mazandaran de janvier à juin 2009, à l’aide de la version iranienne de l’Édinburgh Postnatal Depression Scale (EPDS &gt; 12). À l’aide d’analyses de régression logistique, les odds ratios (OR) pour les facteurs de risque obstétricaux significatifs associés à la DPP à partir des tests chi-carré ont été calculés. Les associations ont été contrôlées pour les facteurs de confusion socio-démographiques possibles. Résultats : Les proportions d’incidence de la dépression survenant sur une période de 12 semaines post-partum étaient de 12,30 %. Le modèle de régression a montré que le risque de DPP était augmenté par une infection urinaire récurrente [OR=2,25, (IC 95 % : 1,15-4,38), une grossesse non désirée [OR = 1,97, (IC 95 % : 1,15-3,35)] et le diabète gestationnel [OR = 3,41, (IC 95 % = 1,46-5,88)] pendant la grossesse. Conclusions : Bien que le mode d’accouchement ne prédisait pas la DPP, d’autres difficultés durant la grossesse étaient associées à des niveaux plus élevés de symptômes dépressifs sur 12 semaines post-partum, nécessitant des interventions ponctuelles.</dcterms:abstract>
+        <dc:date>2015/06/01</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>doaj.org</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://doaj.org/article/870d75205be94f51a48919b14dd24e1f</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 11:35:30</dcterms:dateSubmitted>
+        <bib:pages>13-21</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:2423-5660,%202423-5660">
+        <prism:volume>1</prism:volume>
+        <dc:title>Caspian Journal of Reproductive Medicine</dc:title>
+        <prism:number>2</prism:number>
+        <dc:identifier>ISSN 2423-5660, 2423-5660</dc:identifier>
+    </bib:Journal>
+    <bib:Article rdf:about="#item_6827">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>5</prism:volume>
+                <dc:title>International Journal of Women's Health</dc:title>
+                <dc:identifier>DOI 10.2147/IJWH.S51436</dc:identifier>
+                <dcterms:alternative>Int J Womens Health</dcterms:alternative>
+                <dc:identifier>ISSN 1179-1411</dc:identifier>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Mathisen</foaf:surname>
+                        <foaf:givenName>Siv Elin</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Glavin</foaf:surname>
+                        <foaf:givenName>Kari</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Lien</foaf:surname>
+                        <foaf:givenName>Lars</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Lagerløv</foaf:surname>
+                        <foaf:givenName>Per</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_6829"/>
+        <link:link rdf:resource="#item_6828"/>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>breast-feeding</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>cesarean section</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>perinatal complications</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>postpartum depression</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Prevalence and risk factors for postpartum depressive symptoms in Argentina: a cross-sectional study</dc:title>
+        <dcterms:abstract>INTRODUCTION: Postpartum depression is a prevalent disorder with negative consequences for women, infants, and the family as a whole. Most studies of this disorder have been conducted in Western countries, and studies from developing countries are few. In this paper, we report the first - as far as we are aware - study of the prevalence and risk factors associated with postpartum depressive symptoms in Argentina.
+MATERIALS AND METHODS: The study participants were 86 women attending 6 week checkups, (range 4-12 weeks) postpartum at a private health care center in the metropolitan area of Buenos Aires. The women completed the Edinburgh Postnatal Depression Scale (EPDS) and a questionnaire collecting demographic and obstetric data. Data were described as proportions (percentages). Differences between proportions were assessed with chi-squared tests. To control for possible confounders, we fitted bivariate logistic regression models in which the dependent variable was an EPDS sum score of &lt;10 versus a score of ≥10.
+RESULTS: We found a high prevalence of depressive symptoms. A total of 32 women (37.2%) had an EPDS score of ≥10, 16 (18.6%) had a score between 10 and 12, and 16 (18.6%) had a score of ≥13. In our sample, an EPDS score of ≥10 was significantly associated with multiparity (odds ratio [OR] =3.58; 95% confidence interval [CI]: 1.13-11.30; P=0.030), pregnancy complications (OR =3.40; 95% CI: 1.03-11.26; P=0.045), labor complications (OR =11.43; 95% CI: 1.71-76.61; P=0.012), cesarean section (OR =4.19; 95% CI: 1.10-16.01; P=0.036), and incomplete breast-feeding (OR =5.00; 95% CI: 1.42-17.54; P=0.012).
+CONCLUSION: Our results indicate that postpartum depression may be prevalent in Argentina, and may be associated with incomplete breast-feeding, cesarean section, perinatal complications and multiparity. The prevalence and risk factors for postpartum depression has not been described previously and is a considerable health-related problem among women. Argentinian health professionals should be aware of the high prevalence rate and possible risk factors so that these women and families can be identified and receive adequate support and treatment.</dcterms:abstract>
+        <dc:date>2013</dc:date>
+        <z:language>eng</z:language>
+        <z:shortTitle>Prevalence and risk factors for postpartum depressive symptoms in Argentina</z:shortTitle>
+        <z:libraryCatalog>PubMed</z:libraryCatalog>
+        <bib:pages>787-793</bib:pages>
+        <z:PMID>24294009</z:PMID>
+        <z:PMCID>PMC3839840</z:PMCID>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_6829">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.dovepress.com/article/download/15051</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 11:56:23</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_6828">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PubMed entry</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://www.ncbi.nlm.nih.gov/pubmed/24294009</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-11-24 11:56:17</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_6830">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>7</prism:volume>
+                <dc:title>Proceedings in Obstetrics and Gynecology</dc:title>
+                <prism:number>1</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Salem,</foaf:surname>
+                        <foaf:givenName>Mohammed N.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Thabet</foaf:surname>
+                        <foaf:givenName>Mohamed N.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Fouly</foaf:surname>
+                        <foaf:givenName>Howieda</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Factors affecting the occurrence of postpartum depression among puerperal women in Sohag city, Egypt.</dc:title>
+        <dc:date>2017</dc:date>
+        <bib:pages>4</bib:pages>
+    </bib:Article>
+</rdf:RDF>

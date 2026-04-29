@@ -1,0 +1,1356 @@
+<rdf:RDF
+ xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+ xmlns:z="http://www.zotero.org/namespaces/export#"
+ xmlns:dcterms="http://purl.org/dc/terms/"
+ xmlns:prism="http://prismstandard.org/namespaces/1.2/basic/"
+ xmlns:dc="http://purl.org/dc/elements/1.1/"
+ xmlns:bib="http://purl.org/net/biblio#"
+ xmlns:foaf="http://xmlns.com/foaf/0.1/"
+ xmlns:link="http://purl.org/rss/1.0/modules/link/">
+    <bib:Article rdf:about="https://www.sciencedirect.com/science/article/pii/S0368231514003068">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>44</prism:volume>
+                <dc:title>Journal de Gynécologie Obstétrique et Biologie de la Reproduction</dc:title>
+                <prism:number>7</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>Elsevier</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Andres</foaf:surname>
+                        <foaf:givenName>S.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Boisramé</foaf:surname>
+                        <foaf:givenName>T.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Fritz</foaf:surname>
+                        <foaf:givenName>G.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Viville</foaf:surname>
+                        <foaf:givenName>B.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Kehrli</foaf:surname>
+                        <foaf:givenName>P.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Langer</foaf:surname>
+                        <foaf:givenName>B.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Favre</foaf:surname>
+                        <foaf:givenName>R.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Appendice caudal dans l’espèce humaine: à propos d’un cas</dc:title>
+        <dc:date>2015</dc:date>
+        <z:shortTitle>Appendice caudal dans l’espèce humaine</z:shortTitle>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.sciencedirect.com/science/article/pii/S0368231514003068</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-15 11:06:58</dcterms:dateSubmitted>
+        <bib:pages>670–674</bib:pages>
+    </bib:Article>
+    <bib:Article rdf:about="https://www.sciencedirect.com/science/article/abs/pii/S0151963820306827">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0151-9638"/>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>Elsevier Masson</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sauvage</foaf:surname>
+                        <foaf:givenName>M.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Alsharani</foaf:surname>
+                        <foaf:givenName>O.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Bessis</foaf:surname>
+                        <foaf:givenName>D.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Mazereeuw-Hautier</foaf:surname>
+                        <foaf:givenName>J.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_5531"/>
+        <dc:title>Appendice caudal d’évolution nécrosante</dc:title>
+        <dcterms:abstract>L’appendice caudal (AC) est une malformation congénitale correspondant à la persistance d’un vestige caudal (composé de plusieurs tissus notamment adi…</dcterms:abstract>
+        <dc:date>2020</dc:date>
+        <z:language>en-US</z:language>
+        <z:libraryCatalog>www.sciencedirect.com</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.sciencedirect.com/science/article/abs/pii/S0151963820306827</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-15 11:14:43</dcterms:dateSubmitted>
+        <bib:pages>221-222</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0151-9638">
+        <prism:volume>147</prism:volume>
+        <dc:title>Annales de Dermatologie et de Vénéréologie</dc:title>
+        <dc:identifier>DOI 10.1016/j.annder.2020.09.286</dc:identifier>
+        <prism:number>12</prism:number>
+        <dc:identifier>ISSN 0151-9638</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_5531">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.sciencedirect.com/science/article/abs/pii/S0151963820306827</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-15 11:14:54</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://journals.lww.com/co-pediatrics/citation/1998/10060/caudal_appendage_in_a_full_term_infant.17.aspx">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1040-8703"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Svatek</foaf:surname>
+                        <foaf:givenName>Marie</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Stevens</foaf:surname>
+                        <foaf:givenName>Sonya</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Ment</foaf:surname>
+                        <foaf:givenName>Laura R.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_5532"/>
+        <dc:title>Caudal appendage in a full-term infant</dc:title>
+        <dcterms:abstract>An abstract is unavailable. This article is available as a PDF only.</dcterms:abstract>
+        <dc:date>1998</dc:date>
+        <z:language>en-US</z:language>
+        <z:libraryCatalog>journals.lww.com</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://journals.lww.com/co-pediatrics/citation/1998/10060/caudal_appendage_in_a_full_term_infant.17.aspx</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-15 11:14:46</dcterms:dateSubmitted>
+        <bib:pages>635</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1040-8703">
+        <prism:volume>10</prism:volume>
+        <dc:title>Current Opinion in Pediatrics</dc:title>
+        <prism:number>6</prism:number>
+        <dc:identifier>ISSN 1040-8703</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_5532">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://journals.lww.com/co-pediatrics/citation/1998/10060/caudal_appendage_in_a_full_term_infant.17.aspx</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-15 11:15:31</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.persee.fr/doc/bavf_0001-4192_1984_num_137_3_8367">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>57</prism:volume>
+                <dc:title>Bulletin de l'Académie Vétérinaire de France</dc:title>
+                <dc:identifier>DOI 10.4267/2042/64994</dc:identifier>
+                <prism:number>1</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+                <foaf:name>Persée - Portail des revues scientifiques en SHS</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Rousseau</foaf:surname>
+                        <foaf:givenName>Michel</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Un appendice caudal chez l’homme. Un cas recent resté dans l’ombre et un dossier à reprendre</dc:title>
+        <dcterms:abstract>La naissance, en Malaisie, le 27 décembre 1983, d'un enfant porteur d’un appendice caudal a été trop brièvement et insuffisamment diffusée par la presse. L’auteur la rappelle, photographie à l'appui. Il regrette la fragilité et l'imprécision des données sur -les cas : individuels, et ethniques (?). Insuffisance due, en partie, à une réaction humaine vive, voire contradictoire. Elle perturbe historique et bilan. Il rappelle combien la tératogénèse est liée, ici, à l’embryogénèse et à l’Evolution. Il propose une classification des types d’appendice caudal bien distingués de la Spina bifida. Il tente d'y intégrer : — d'une part, les rares cas suffisamment précis ; — d'autre part, les personnages à queue de l’iconographie, depuis le Paléolithique, et du légendaire. En conclusion, il montre, dans l’appendice caudal un révélateur de l’homme corporel et mental, individuel et social, présent et passé.</dcterms:abstract>
+        <dc:date>1984</dc:date>
+        <z:language>fre</z:language>
+        <z:libraryCatalog>www.persee.fr</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.persee.fr/doc/bavf_0001-4192_1984_num_137_3_8367</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-15 11:18:47</dcterms:dateSubmitted>
+        <dc:rights>free</dc:rights>
+        <bib:pages>417-433</bib:pages>
+    </bib:Article>
+    <bib:Article rdf:about="https://www.sciencedirect.com/science/article/pii/S0929693X1471797X">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0929-693X"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Drider-hadiouche</foaf:surname>
+                        <foaf:givenName>K.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Hamzy</foaf:surname>
+                        <foaf:givenName>M.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Giard</foaf:surname>
+                        <foaf:givenName>H.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Pollet</foaf:surname>
+                        <foaf:givenName>S.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_5536"/>
+        <dc:title>Appendice caudal : a propos d’un cas</dc:title>
+        <dcterms:abstract>Dysraphisme occulte : a type d’appendice caudal entité très rare. Nous vous rapportant un cas d’un nouveau -né, qui est né avec une queue de 2cm de long qui s’insère à 15mm de la marge anale un peu latéralisée à droite. L’examen neurologique Ainsi que l’échographie médullaire sont normaux. Opéré à l’âge de 4 mois dont les suites Sont simples.</dcterms:abstract>
+        <dc:date>2014</dc:date>
+        <z:shortTitle>SFCP P-082 - Appendice caudal</z:shortTitle>
+        <z:libraryCatalog>ScienceDirect</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.sciencedirect.com/science/article/pii/S0929693X1471797X</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-15 11:24:59</dcterms:dateSubmitted>
+        <bib:pages>537</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0929-693X">
+        <dcterms:isPartOf>
+            <bib:Series>
+                <dc:title>Congrès des Sociétés de Pédiatrie, Lyon, 22-24 mai 2014</dc:title>
+            </bib:Series>
+        </dcterms:isPartOf>
+        <prism:volume>21</prism:volume>
+        <dc:title>Archives de Pédiatrie</dc:title>
+        <dc:identifier>DOI 10.1016/S0929-693X(14)71797-X</dc:identifier>
+        <prism:number>5</prism:number>
+        <dcterms:alternative>Archives de Pédiatrie</dcterms:alternative>
+        <dc:identifier>ISSN 0929-693X</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_5536">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>ScienceDirect Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.sciencedirect.com/science/article/abs/pii/S0929693X1471797X</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-15 11:25:06</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_5537">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1015-8146"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Cogulu</foaf:surname>
+                        <foaf:givenName>O.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Pariltay</foaf:surname>
+                        <foaf:givenName>E.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Koroglu</foaf:surname>
+                        <foaf:givenName>O. A.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Aykut</foaf:surname>
+                        <foaf:givenName>A.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Ozyurek</foaf:surname>
+                        <foaf:givenName>R.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Levent</foaf:surname>
+                        <foaf:givenName>E.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Kultursay</foaf:surname>
+                        <foaf:givenName>N.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Ozkinay</foaf:surname>
+                        <foaf:givenName>F.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_5538"/>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Female</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Humans</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Pregnancy</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Male</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Child, Preschool</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Abnormalities, Multiple</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Adipose Tissue</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Connective Tissue</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Diseases in Twins</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Fetal Growth Retardation</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Genome-Wide Association Study</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Hyaline Cartilage</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Karyotyping</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Sacrococcygeal Region</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Twins, Monozygotic</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Ultrasonography, Prenatal</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Genome wide analysis in a discordant monozygotic twin with caudal appendage and multiple congenital anomalies</dc:title>
+        <dcterms:abstract>Caudal appendage is a rare dysmorphic feature of which etiologic mechanisms are not well understood. Here we report monozygotic (MZ) twin brothers who are discordant for the caudal appendage and multiple congenital anomalies. Twins were the product of a 33 weeks of gestation, monochorionic-diamniotic pregnancy. On admission the proband had micrognathia, beaked nose, hypospadias, caudal appendage and juxtaductal aorta coarctation. At birth, he was small for gestational age and he had transient hypothyroidism which was detected in the newborn period. Karyotype analysis showed 46,XY. Monozygosity was shown by 15 microsatellite markers plus amelogenin (AmpFlSTR Identifiler PCR Amplification Kit, Applied Biosystems). Genome-wide copy number analysis of the twins by DNA-DNA hybridization of whole genomic DNA (NimbleGen Human CGH 385K WG-T v2.0 array) showed a significant difference at two neighboring probes with Log2 ratio: 0.72088 which are located on chromosome 3p12.3. Further analysis by high resolution of chromosome 3 array (Roche NimbleGen Human HG18 CHR3 FT Median Probe Spacing 475 bp) and quantitative PCR analysis did not confirm the deletion.</dcterms:abstract>
+        <dc:date>2013</dc:date>
+        <z:language>eng</z:language>
+        <z:libraryCatalog>PubMed</z:libraryCatalog>
+        <bib:pages>85-91</bib:pages>
+        <z:PMID>23610870</z:PMID>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1015-8146">
+        <prism:volume>24</prism:volume>
+        <dc:title>Genetic Counseling (Geneva, Switzerland)</dc:title>
+        <prism:number>1</prism:number>
+        <dcterms:alternative>Genet Couns</dcterms:alternative>
+        <dc:identifier>ISSN 1015-8146</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_5538">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PubMed entry</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://www.ncbi.nlm.nih.gov/pubmed/23610870</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-15 11:30:50</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://pubmed.ncbi.nlm.nih.gov/15480126/">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1528-1159"/>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>Spine (Phila Pa 1976)</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Muthukumar</foaf:surname>
+                        <foaf:givenName>Natarajan</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_5540"/>
+        <link:link rdf:resource="#item_5541"/>
+        <dc:title>The &quot;human tail&quot;: a rare cause of tethered cord: a case report</dc:title>
+        <dcterms:abstract>This case illustrates that the so-called &quot;human tail&quot; or the dorsal cutaneous appendage is not just a marker of underlying occult spinal dysraphism. In rare cases, the appendage itself can be the tethering lesion. In every case of dorsal cutaneous appendage, the surgeon should diligently search for …</dcterms:abstract>
+        <dc:date>2004</dc:date>
+        <z:language>en</z:language>
+        <z:shortTitle>The &quot;human tail&quot;</z:shortTitle>
+        <z:libraryCatalog>pubmed.ncbi.nlm.nih.gov</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://pubmed.ncbi.nlm.nih.gov/15480126/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-15 11:32:55</dcterms:dateSubmitted>
+        <bib:pages>E476–E478</bib:pages>
+        <z:PMID>15480126</z:PMID>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1528-1159">
+        <prism:volume>29</prism:volume>
+        <dc:title>Spine</dc:title>
+        <dc:identifier>DOI 10.1097/01.brs.0000142006.65186.5f</dc:identifier>
+        <prism:number>20</prism:number>
+        <dc:identifier>ISSN 1528-1159</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_5540">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PubMed entry</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://www.ncbi.nlm.nih.gov/pubmed/15480126</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-15 11:32:59</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_5541">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://pubmed.ncbi.nlm.nih.gov/15480126/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-15 11:33:03</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_5542">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1016-2291"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Donovan</foaf:surname>
+                        <foaf:givenName>Daniel J.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Pedersen</foaf:surname>
+                        <foaf:givenName>Robert C.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_5543"/>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Female</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Humans</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Infant, Newborn</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Lipoma</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Lumbar Vertebrae</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Neural Tube Defects</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Sacrum</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Spinal Cord Neoplasms</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Human tail with noncontiguous intraspinal lipoma and spinal cord tethering: case report and embryologic discussion</dc:title>
+        <dcterms:abstract>Children born with a tail-like appendage have a rare malformation that is frequently associated with abnormalities of the spine and spinal cord. A contiguous fibrolipoma is usually seen extending from the subcutaneous portion of the tail into the inferior spinal cord, resulting in tethered cord syndrome. We present the case of a child born with a tail and intraspinal lipoma that were not contiguous with each other, and were separated by an intact layer of lumbosacral fascia. The tail and lipoma were removed and the spinal cord untethered, and the child is neurologically normal 2 years after surgery. The absence of a contiguous lipoma from the tail to the spinal cord suggests that this condition may be principally caused by a disorder of secondary neurulation and/or regression of the normal embryonic tail bud. The embryology of the lower spine is reviewed and possible etiologies discussed.</dcterms:abstract>
+        <dc:date>2005</dc:date>
+        <z:language>eng</z:language>
+        <z:shortTitle>Human tail with noncontiguous intraspinal lipoma and spinal cord tethering</z:shortTitle>
+        <z:libraryCatalog>PubMed</z:libraryCatalog>
+        <bib:pages>35-40</bib:pages>
+        <z:PMID>15886511</z:PMID>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1016-2291">
+        <prism:volume>41</prism:volume>
+        <dc:title>Pediatric Neurosurgery</dc:title>
+        <dc:identifier>DOI 10.1159/000084863</dc:identifier>
+        <prism:number>1</prism:number>
+        <dcterms:alternative>Pediatr Neurosurg</dcterms:alternative>
+        <dc:identifier>ISSN 1016-2291</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_5543">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PubMed entry</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://www.ncbi.nlm.nih.gov/pubmed/15886511</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-15 11:36:08</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_5544">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0946-7211"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Gönül</foaf:surname>
+                        <foaf:givenName>E.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Izci</foaf:surname>
+                        <foaf:givenName>Y.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Ongürü</foaf:surname>
+                        <foaf:givenName>O.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Timurkaynak</foaf:surname>
+                        <foaf:givenName>E.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Seber</foaf:surname>
+                        <foaf:givenName>N.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_5545"/>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Humans</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Male</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Infant</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Animals</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Lipoma</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Lumbar Vertebrae</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Neural Tube Defects</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Sacrum</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Magnetic Resonance Imaging</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Microsurgery</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Spinal Dysraphism</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Spinal Neoplasms</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Tail</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Tomography, X-Ray Computed</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:title>The human tail associated with intraspinal lipoma: case report</dc:title>
+        <dcterms:abstract>A case of a tail in a 9-month-old baby is reported. Computed tomography and magnetic resonance imaging clearly demonstrated the presence of spina bifida and lipoma continuous from the tail to the spinal canal. A few medical-historical aspects are discussed. The human tail may be related to spinal dysraphism and requires detailed neuroimaging investigation and microsurgery.</dcterms:abstract>
+        <dc:date>2000</dc:date>
+        <z:language>eng</z:language>
+        <z:shortTitle>The human tail associated with intraspinal lipoma</z:shortTitle>
+        <z:libraryCatalog>PubMed</z:libraryCatalog>
+        <bib:pages>215-218</bib:pages>
+        <z:PMID>11270835</z:PMID>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0946-7211">
+        <prism:volume>43</prism:volume>
+        <dc:title>Minimally invasive neurosurgery: MIN</dc:title>
+        <dc:identifier>DOI 10.1055/s-2000-14510</dc:identifier>
+        <prism:number>4</prism:number>
+        <dcterms:alternative>Minim Invasive Neurosurg</dcterms:alternative>
+        <dc:identifier>ISSN 0946-7211</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_5545">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PubMed entry</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://www.ncbi.nlm.nih.gov/pubmed/11270835</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-15 11:36:45</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_5546">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1433-0350"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Deo</foaf:surname>
+                        <foaf:givenName>Rama Chandra</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Acharya</foaf:surname>
+                        <foaf:givenName>Abhijit</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Mahapatra</foaf:surname>
+                        <foaf:givenName>A. K.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Panigrahi</foaf:surname>
+                        <foaf:givenName>Souvagya</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_5547"/>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Humans</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Infant, Newborn</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Neural Tube Defects</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Magnetic Resonance Imaging</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Spinal Dysraphism</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Bony human tail</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Multiple surgeries</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Newborn</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Spina Bifida Occulta</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Spinal Cord</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Spinal dysraphism</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Spine</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Thoracic bony human tail in a newborn baby: a rare case and review of literature</dc:title>
+        <dcterms:abstract>BACKGROUND: The dorsal cutaneous appendage or so-called human tail is considered to be a cutaneous marker of underlying occult dysraphism.
+CASE PRESENTATION: We are presenting an unusual case of spinal dysraphism with a bony human tail at midthoracic region occurring in a newborn baby with tethered cord (conus at L4). Physical examination was unremarkable except for a thoracic appendage and a dermal sinus over coccyx region. Magnetic resonance imaging (MRI) scan of spine revealed bony outgrowth arising from D7 posterior element with multiple butterfly-shaped vertebrae found at D2 D4 D8 D9 D10 with low-lying conus at L4-L5 level. Surgical excision of the tail and untethering of the spinal cord along with excision of dermal sinus were performed. The infant had an uneventful postoperative period and was unchanged neurologically.
+CONCLUSION: To our knowledge, no similar case has been reported in English literature till date.
+DISCUSSION: The specific features of this rare case of human tail treated surgically are discussed in light of the available literature.</dcterms:abstract>
+        <dc:date>2023-11</dc:date>
+        <z:language>eng</z:language>
+        <z:shortTitle>Thoracic bony human tail in a newborn baby</z:shortTitle>
+        <z:libraryCatalog>PubMed</z:libraryCatalog>
+        <bib:pages>3317-3321</bib:pages>
+        <z:PMID>37289286</z:PMID>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1433-0350">
+        <prism:volume>39</prism:volume>
+        <dc:title>Child's Nervous System: ChNS: Official Journal of the International Society for Pediatric Neurosurgery</dc:title>
+        <dc:identifier>DOI 10.1007/s00381-023-06013-z</dc:identifier>
+        <prism:number>11</prism:number>
+        <dcterms:alternative>Childs Nerv Syst</dcterms:alternative>
+        <dc:identifier>ISSN 1433-0350</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_5547">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PubMed entry</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://www.ncbi.nlm.nih.gov/pubmed/37289286</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-15 11:38:49</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://pubmed.ncbi.nlm.nih.gov/21991405/">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:2090-3472"/>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>Adv Orthop</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>Cai C</foaf:surname></foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>Shi O</foaf:surname></foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>Shen C</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_5549"/>
+        <link:link rdf:resource="#item_5550"/>
+        <link:link rdf:resource="#item_5551"/>
+        <dc:title>Surgical treatment of a patient with human tail and multiple abnormalities of the spinal cord and column</dc:title>
+        <dcterms:abstract>The dorsal cutaneous appendage, or so-called human tail, is often considered to be a cutaneous marker of underlying occult dysraphism. The authors present a case of human tail occurring in a 9-month-old infant with multiple abnormalities of the spinal cord and spine. Examination revealed unremarkabl …</dcterms:abstract>
+        <dc:date>2010</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>pubmed.ncbi.nlm.nih.gov</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://pubmed.ncbi.nlm.nih.gov/21991405/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-15 11:40:29</dcterms:dateSubmitted>
+        <bib:pages>4</bib:pages>
+        <z:PMID>21991405</z:PMID>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:2090-3472">
+        <prism:volume>2011</prism:volume>
+        <dc:title>Advances in orthopedics</dc:title>
+        <dc:identifier>DOI 10.4061/2011/153797</dc:identifier>
+        <prism:number>1</prism:number>
+        <dc:identifier>ISSN 2090-3472</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_5549">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PubMed entry</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://www.ncbi.nlm.nih.gov/pubmed/21991405</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-15 11:40:31</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_5550">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://pubmed.ncbi.nlm.nih.gov/21991405/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-15 11:40:37</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_5551">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Texte intégral</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://europepmc.org/articles/pmc3170723?pdf=render</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-15 11:41:08</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_5571">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1531-5037"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Singh</foaf:surname>
+                        <foaf:givenName>Deepak Kumar</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Kumar</foaf:surname>
+                        <foaf:givenName>Basant</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sinha</foaf:surname>
+                        <foaf:givenName>V. D.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Bagaria</foaf:surname>
+                        <foaf:givenName>H. R.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_5572"/>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Humans</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Male</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Child, Preschool</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Abnormalities, Multiple</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Sacrococcygeal Region</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Spina Bifida Occulta</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:title>The human tail: rare lesion with occult spinal dysraphism--a case report</dc:title>
+        <dcterms:abstract>Human tail or tail-like caudal cutaneous appendage is a rare fingerlike, midline protrusion at the lumbosacrococcygeal region, often associated with occult spinal dysraphism. A 2-month-old male child presented here had a lumbosacral tail-like appendage with underlying spinal dysraphism without any appreciable neurological deficit. In contradiction to a previous report, true vestigial tails are not benign because they may be associated with underlying dysraphic state. About 50% of the cases were associated with either meningocele or spina bifida occulta. Management of such lesions must include complete neurological history and examination as well as magnetic resonance or computed tomographic imaging. After diagnosis, microsurgery should be performed if there is any intraspinal component to avoid any damage and neurological deficit.</dcterms:abstract>
+        <dc:date>2008-09</dc:date>
+        <z:language>eng</z:language>
+        <z:shortTitle>The human tail</z:shortTitle>
+        <z:libraryCatalog>PubMed</z:libraryCatalog>
+        <bib:pages>e41-43</bib:pages>
+        <z:PMID>18778987</z:PMID>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1531-5037">
+        <prism:volume>43</prism:volume>
+        <dc:title>Journal of Pediatric Surgery</dc:title>
+        <dc:identifier>DOI 10.1016/j.jpedsurg.2008.04.030</dc:identifier>
+        <prism:number>9</prism:number>
+        <dcterms:alternative>J Pediatr Surg</dcterms:alternative>
+        <dc:identifier>ISSN 1531-5037</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_5572">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PubMed entry</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://www.ncbi.nlm.nih.gov/pubmed/18778987</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-17 13:19:31</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_5573">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0011-9075"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Aso</foaf:surname>
+                        <foaf:givenName>M.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Kawaguchi</foaf:surname>
+                        <foaf:givenName>T.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Mihara</foaf:surname>
+                        <foaf:givenName>M.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Shimao</foaf:surname>
+                        <foaf:givenName>S.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Morimoto</foaf:surname>
+                        <foaf:givenName>K.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sakinaga</foaf:surname>
+                        <foaf:givenName>Y.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_5574"/>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Female</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Humans</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Child, Preschool</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Animals</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Lipoma</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Spinal Dysraphism</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Tail</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Spina Bifida Occulta</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Buttocks</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Pseudotail associated with spinal dysraphism</dc:title>
+        <dcterms:abstract>A 5-year-old girl had a caudal appendage and her left buttock was larger than the righ buttock. X-ray examination revealed spina bifida and bony defect of sacrum; computed tomography demonstrated the extension of the tumor from subcutaneous tissue to the spinal canal. Histologically, the pseudotail contained lobulated fatty tissue which was consistent with lipoma. It emphasizes the fact that even lesions that are not situated in the median line should be carefully explored before excision.</dcterms:abstract>
+        <dc:date>1987</dc:date>
+        <z:language>eng</z:language>
+        <z:libraryCatalog>PubMed</z:libraryCatalog>
+        <bib:pages>45-48</bib:pages>
+        <z:PMID>3542615</z:PMID>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0011-9075">
+        <prism:volume>174</prism:volume>
+        <dc:title>Dermatologica</dc:title>
+        <dc:identifier>DOI 10.1159/000248980</dc:identifier>
+        <prism:number>1</prism:number>
+        <dcterms:alternative>Dermatologica</dcterms:alternative>
+        <dc:identifier>ISSN 0011-9075</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_5574">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PubMed entry</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://www.ncbi.nlm.nih.gov/pubmed/3542615</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-17 13:31:40</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_5575">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0046-8177"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Dao</foaf:surname>
+                        <foaf:givenName>A. H.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Netsky</foaf:surname>
+                        <foaf:givenName>M. G.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_5576"/>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Adolescent</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Adult</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Female</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Humans</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Infant, Newborn</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Male</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Sex Factors</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Animals</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Sacrococcygeal Region</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Tail</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Spina Bifida Occulta</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Biological Evolution</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Skin Abnormalities</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Human tails and pseudotails</dc:title>
+        <dcterms:abstract>A case of a tail in a 2-week-old infant is reported, and findings from a review of 33 previously reported cases of true tails and pseudotails are summarized. The true, or persistent, vestigial tail of humans arises from the most distal remnant of the embryonic tail. It contains adipose and connective tissue, central bundles of striated muscle, blood vessels, and nerves and is covered by skin. Bone, cartilage, notochord, and spinal cord are lacking. The true tail arises by retention of structures found normally in fetal development. It may be as long as 13 cm, can move and contract, and occurs twice as often in males as in females. A true tail is easily removed surgically, without residual effects. It is rarely familial. Pseudotails are varied lesions having in common a lumbosacral protrusion and a superficial resemblance to persistent vestigial tails. The most frequent cause of a pseudotail in a series of ten cases obtained from the literature was an anomalous prolongation of the coccygeal vertebrae. Additional lesions included two lipomas, and one each of teratoma, chondromegaly , glioma, and a thin, elongated parasitic fetus.</dcterms:abstract>
+        <dc:date>1984</dc:date>
+        <z:language>eng</z:language>
+        <z:libraryCatalog>PubMed</z:libraryCatalog>
+        <bib:pages>449-453</bib:pages>
+        <z:PMID>6373560</z:PMID>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0046-8177">
+        <prism:volume>15</prism:volume>
+        <dc:title>Human Pathology</dc:title>
+        <dc:identifier>DOI 10.1016/s0046-8177(84)80079-9</dc:identifier>
+        <prism:number>5</prism:number>
+        <dcterms:alternative>Hum Pathol</dcterms:alternative>
+        <dc:identifier>ISSN 0046-8177</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_5576">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PubMed entry</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://www.ncbi.nlm.nih.gov/pubmed/6373560</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-17 13:37:59</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://linkinghub.elsevier.com/retrieve/pii/S2213576621000233">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:22135766"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Forte</foaf:surname>
+                        <foaf:givenName>Humberto</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Lopes Soares</foaf:surname>
+                        <foaf:givenName>Carlos Eduardo</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Maria De Holanda Góes Bezerra</foaf:surname>
+                        <foaf:givenName>Márcia</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>De Araujo Verdiano</foaf:surname>
+                        <foaf:givenName>Verlene</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Honorio</foaf:surname>
+                        <foaf:givenName>Rodrigo Schuler</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Brilhante</foaf:surname>
+                        <foaf:givenName>Francisco Das Chagas Barros</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>A true human tail in neonate</dc:title>
+        <dc:date>03/2021</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://linkinghub.elsevier.com/retrieve/pii/S2213576621000233</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-25 13:38:59</dcterms:dateSubmitted>
+        <bib:pages>101801</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:22135766">
+        <prism:volume>66</prism:volume>
+        <dc:title>Journal of Pediatric Surgery Case Reports</dc:title>
+        <dc:identifier>DOI 10.1016/j.epsc.2021.101801</dc:identifier>
+        <dcterms:alternative>Journal of Pediatric Surgery Case Reports</dcterms:alternative>
+        <dc:identifier>ISSN 22135766</dc:identifier>
+    </bib:Journal>
+    <bib:Article rdf:about="https://onlinelibrary.wiley.com/doi/abs/10.1002/ca.23609">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1098-2353"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Tojima</foaf:surname>
+                        <foaf:givenName>Sayaka</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Yamada</foaf:surname>
+                        <foaf:givenName>Shigehito</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_5588"/>
+        <link:link rdf:resource="#item_5589"/>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>diagnosis</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>congenital anomalies</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>spina bifida</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>tail</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Classification of the “human tail”: Correlation between position, associated anomalies, and causes</dc:title>
+        <dcterms:abstract>Introduction Numerous case reports have indicated that the “human tail” is not always a harmless protrusion but can be associated with anomalies such as occult dysraphic malformations. However, the definition and classification of this anomaly have not been discussed. A prevailing hypothesis is that the “human tail” is a residual embryonic tail. Herein, we attempted to classify and define the human tail and investigate the frequency of this anomaly. Materials and Methods We first defined the human tail as a protrusion on the dorsal side of the lumbar, sacrococcygeal, and para-anal regions identified after birth. We collected case reports written in English, Japanese, French, German, and Italian that were published from the 1880s to the present. Results We discovered two important findings: (a) the cause of this anomaly may differ even though the “tails” resemble each other closely in appearance and (b) its position tends to be correlated with the type of anomaly and its associated cause. We propose a new classification of the human tail based on these findings. Conclusion Our classification may facilitate more accurate treatment and precise case descriptions of the human tail.</dcterms:abstract>
+        <dc:date>2020</dc:date>
+        <z:language>en</z:language>
+        <z:shortTitle>Classification of the “human tail”</z:shortTitle>
+        <z:libraryCatalog>Wiley Online Library</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://onlinelibrary.wiley.com/doi/abs/10.1002/ca.23609</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-25 13:44:15</dcterms:dateSubmitted>
+        <dc:rights>© 2020 Wiley Periodicals, Inc.</dc:rights>
+        <dc:description>_eprint: https://onlinelibrary.wiley.com/doi/pdf/10.1002/ca.23609</dc:description>
+        <bib:pages>929-942</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1098-2353">
+        <prism:volume>33</prism:volume>
+        <dc:title>Clinical Anatomy</dc:title>
+        <dc:identifier>DOI 10.1002/ca.23609</dc:identifier>
+        <prism:number>6</prism:number>
+        <dc:identifier>ISSN 1098-2353</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_5588">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://onlinelibrary.wiley.com/doi/abs/10.1002/ca.23609</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-25 13:44:43</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_5589">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Version soumise</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://dlisv03.media.osaka-cu.ac.jp/contents/osakacu/journal/10982353-33-6-929.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-25 13:44:55</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+</rdf:RDF>

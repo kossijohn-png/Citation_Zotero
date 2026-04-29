@@ -1,0 +1,1343 @@
+<rdf:RDF
+ xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+ xmlns:z="http://www.zotero.org/namespaces/export#"
+ xmlns:dcterms="http://purl.org/dc/terms/"
+ xmlns:dc="http://purl.org/dc/elements/1.1/"
+ xmlns:vcard="http://nwalsh.com/rdf/vCard#"
+ xmlns:foaf="http://xmlns.com/foaf/0.1/"
+ xmlns:bib="http://purl.org/net/biblio#"
+ xmlns:link="http://purl.org/rss/1.0/modules/link/"
+ xmlns:prism="http://prismstandard.org/namespaces/1.2/basic/">
+    <bib:Article rdf:about="https://www.sciencedirect.com/science/article/pii/S1775878522004088">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1775-8785"/>
+        <dc:publisher>
+            <foaf:Organization>
+                <vcard:adr>
+                    <vcard:Address>
+                       <vcard:locality>Tunisie</vcard:locality>
+                    </vcard:Address>
+                </vcard:adr>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Kotti</foaf:surname>
+                        <foaf:givenName>N.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Kchaou</foaf:surname>
+                        <foaf:givenName>A.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sellami</foaf:surname>
+                        <foaf:givenName>I.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Dhouib</foaf:surname>
+                        <foaf:givenName>F.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Hajjaji</foaf:surname>
+                        <foaf:givenName>M.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Marrakchi</foaf:surname>
+                        <foaf:givenName>S.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Masmoudi</foaf:surname>
+                        <foaf:givenName>M. L.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Turki</foaf:surname>
+                        <foaf:givenName>H.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Hammami</foaf:surname>
+                        <foaf:givenName>K. J.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_6972"/>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Absenteeism</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Absentéisme</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Allergic contact dermatitis</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Dermatite de contact allergique</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Productivité</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Productivity</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Impact de la dermatite de contact allergique sur l’activité professionnelle chez une population de travailleurs dans la région du Sud tunisien</dc:title>
+        <dcterms:abstract>Résumé
+Introduction
+La dermatite de contact allergique (DCA) représente la première cause de dermatose professionnelle. Ses formes cliniques sont multiples et la sévérité des lésions varie dans le temps chez un même patient. Les lésions sont souvent récurrentes et invalidantes et peuvent entraver l’activité professionnelle.
+But du travail
+Le but de notre étude était d’étudier les répercussions de la DCA sur l’activité professionnelle.
+Patients et méthodes
+Il s’agit d’une étude transversale menée auprès des patients suivis pour DCA à l’unité de Dermato-Allergologie du CHU Hédi Chaker de Sfax pendant une période de trois mois allant du début janvier jusqu’au fin mars 2019. L’évaluation du retentissement de la DCA sur l’activité professionnelle était réalisée par l’échelle validée de Work Productivity and Activity Impairment (WPAI).
+Résultats
+Au total 78 patients étaient inclus dans l’étude. La DCA était responsable de 12,6±15,1 % d’absentéisme, de 50±25,5 % de présentéisme, d’une baisse moyenne de 55,3±25,6 % de la productivité et d’une baisse moyenne de 41,9±25,4 % des activités quotidiennes habituelles au cours des sept derniers jours. L’absentéisme était associé à l’ancienneté de la DCA, à son aspect chronique, à une localisation au niveau des pieds, à la sensibilisation aux allergènes de colophane et de Baume de Pérou et à l’exercice dans le secteur de bâtiments travaux publics (BTP). Le présentéisme était associé au nombre de poussées de la DCA, à son aspect chronique, à la localisation au niveau de la main, aux allergènes suivants : chrome, colophane, baume de Pérou, Thiuram-Mix et Fragrance-Mix et à l’exercice dans les secteurs du BTP et de l’agroalimentaire. La baisse de la productivité était associée au nombre de poussées, à l’aspect chronique, à la localisation au niveau de la main et au niveau des pieds et aux allergènes suivants : colophane, baume de Pérou, Thiuram-Mix et Fragrance-Mix. La baisse des activités quotidiennes était associée au nombre de poussées, aux allergènes Thiuram-Mix et Fragrance-Mix. Les secteurs d’activité les plus vulnérables étaient les BTP, la santé et l’agroalimentaire.
+Conclusion
+Notre étude met en exergue l’impact négatif de la dermatite de contact allergique sur l’activité professionnelle. La prévention des dermatoses allergiques d’origine professionnelle nécessite une bonne connaissance des conditions du travail afin de les adapter au travailleur.
+Summary
+Introduction
+Allergic contact dermatitis (ACD) is a common chronic skin disease that generates considerable public-health and socioeconomic costs. This disease affects the quality of life and the occupational activity of patients.
+Aims
+To assess the impact of allergic contact dermatitis on patients’ work productivity.
+Methods
+This is a cross-sectional study carried out from January to March 2019. All active patients diagnosed with ACD in the Dermato-Allergology Unit of the Occupational Medicine Department at Hedi Chaker University Hospital, in Sfax, were included. The impact of skin disease on the work productivity was measured using the Work Productivity and Activity Impairment (WPAI).
+Results
+The study population consisted of 78 patients. Over the previous 7 days, absenteeism rate was 12.6±15.1%, presenteeism rate was 50±25.5%, overall work productivity loss was 55.3±25.6%, and daily activity impairment was 41.9±25.4%. Absenteeism was associated with ancientness of the disease, chronicity, feet's location and some allergens: rosin and balsum of Peru and the exercise in public works building. Presenteeism was associated with chronicity and number of relapses, hands’ location and allergens: chromium, rosin, balsum of Peru, Thiuram-Mix and Fragrance-Mix and the exercise in public works building and agrifood. Overall work productivity loss was associated with number of relapses, chronicity, hands’ and feet's location and allergens: rosin, balsum of Peru, Thiuram-Mix and Fragrance-Mix.
+Conclusion
+The impact of allergic contact dermatitis on occupational activity seems important and requires specific attention from the occupational physician.</dcterms:abstract>
+        <dc:date>2023</dc:date>
+        <z:libraryCatalog>ScienceDirect</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.sciencedirect.com/science/article/pii/S1775878522004088</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-02-04 08:32:59</dcterms:dateSubmitted>
+        <bib:pages>101688</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1775-8785">
+        <prism:volume>84</prism:volume>
+        <dc:title>Archives des Maladies Professionnelles et de l'Environnement</dc:title>
+        <dc:identifier>DOI 10.1016/j.admp.2022.11.005</dc:identifier>
+        <prism:number>3</prism:number>
+        <dcterms:alternative>Archives des Maladies Professionnelles et de l'Environnement</dcterms:alternative>
+        <dc:identifier>ISSN 1775-8785</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_6972">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>ScienceDirect Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.sciencedirect.com/science/article/pii/S1775878522004088</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-02-04 08:33:05</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.sciencedirect.com/science/article/pii/S0335745797801797">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0335-7457"/>
+        <dc:publisher>
+            <foaf:Organization>
+                <vcard:adr>
+                    <vcard:Address>
+                       <vcard:locality>France</vcard:locality>
+                    </vcard:Address>
+                </vcard:adr>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Collet</foaf:surname>
+                        <foaf:givenName>E.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Lacroix</foaf:surname>
+                        <foaf:givenName>M.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Didier</foaf:surname>
+                        <foaf:givenName>A. F.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Mesmacque</foaf:surname>
+                        <foaf:givenName>D.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Lambert</foaf:surname>
+                        <foaf:givenName>D.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_6974"/>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Allergie professionnelle</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Contact dermatitis</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Dermite de contact</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Occupational allergy</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Viticulteur</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Winegrower</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Dermites de contact chez le viticulteur</dc:title>
+        <dcterms:abstract>Résumé
+Les dermites de contact chez les viticulteurs sont fréquentes, souvent irritatives, plus rarement immuno-allergiques. La plupart d'entre elles sont liées à l'utilisation de produits phytosanitaires : fongicides, herbicides ou insecticides. Elles sont fréquemment aéroportées, d'évolution saisonnière et aggravées par certaines conditions climatiques. Les autres dermatoses observées chez les professionnels de la vigne sont liées à l'entretien de l'exploitation, au machinisme, aux bricolages divers ou aux conditions de travail.
+Summary
+Contact dermatitis is frequent in winegrowers. It is usually irritative, more rarely immunoallergic. Most cases are related to the use of fungicides, herbicides or insecticides, which are frequently airborne with a seasonal course and aggravated by certain climatic conditions. The other dermatoses observed in winegrowers are related to vineyard maintenance, machinery, various odd jobs and working conditions.</dcterms:abstract>
+        <dc:date>1997</dc:date>
+        <z:libraryCatalog>ScienceDirect</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.sciencedirect.com/science/article/pii/S0335745797801797</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-02-04 08:33:17</dcterms:dateSubmitted>
+        <bib:pages>377-380</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0335-7457">
+        <dcterms:isPartOf>
+            <bib:Series>
+                <dc:title>Journées Nationales de la Société Française D'allergologie et D'immunologie Clinique</dc:title>
+            </bib:Series>
+        </dcterms:isPartOf>
+        <prism:volume>37</prism:volume>
+        <dc:title>Revue Française d'Allergologie et d'Immunologie Clinique</dc:title>
+        <dc:identifier>DOI 10.1016/S0335-7457(97)80179-7</dc:identifier>
+        <prism:number>3</prism:number>
+        <dcterms:alternative>Revue Française d'Allergologie et d'Immunologie Clinique</dcterms:alternative>
+        <dc:identifier>ISSN 0335-7457</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_6974">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>ScienceDirect Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.sciencedirect.com/science/article/pii/S0335745797801797</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-02-04 08:33:22</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_6975">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0105-1873"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Verma</foaf:surname>
+                        <foaf:givenName>Ghanshyam</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sharma</foaf:surname>
+                        <foaf:givenName>Nand Lal</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Shanker</foaf:surname>
+                        <foaf:givenName>Vinay</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Mahajan</foaf:surname>
+                        <foaf:givenName>Vikram K.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Tegta</foaf:surname>
+                        <foaf:givenName>Gita Ram</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_6976"/>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Adult</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Female</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Humans</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Middle Aged</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Pesticides</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Aged</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Male</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Aged, 80 and over</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>India</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Vegetables</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Agricultural Workers' Diseases</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Allergens</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Dermatitis, Allergic Contact</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Dermatitis, Occupational</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Facial Dermatoses</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Fruit</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Hand Dermatoses</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Patch Tests</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Pesticide contact dermatitis in fruit and vegetable farmers of Himachal Pradesh (India)</dc:title>
+        <dcterms:abstract>BACKGROUND: Not many studies on pesticide allergic contact dermatitis are available from Himachal Pradesh (India).
+OBJECTIVE: We studied the role of commonly used pesticides in causing allergic contact dermatitis in fruit and vegetable farmers in the region.
+METHODS: 30 fruit and vegetable farmer patients having dermatitis involving face, neck, hands, and feet and 20 controls comprising 2 groups of 10 subjects each: Group-1 had history of exposure to pesticides but no dermatitis and Group-2 having neither dermatitis nor history of exposure to pesticides, were patch tested with 10 most common pesticides used in the region.
+RESULTS AND CONCLUSION: These 30 patients (M : F 21 : 9) were between 22-81 years of age having dermatitis for 4 days to 20 years with relapses and remissions. 21 patients had seasonal exacerbation. 10 patients attributed exacerbation of dermatitis to exposure to pesticides. Positive patch test reactions from pesticides were observed in 8 patients only. Captan was the most common sensitizer (5 patients), 2 patients were sensitive to propargite. Chlorpyrifos, tree spray oil and thiuram gave positive reaction in 1 patient each. 3 controls from Group-1 showed positive reactions to multiple pesticides. Pesticide related contact dermatitis appears more common than expected.</dcterms:abstract>
+        <dc:date>2007-11</dc:date>
+        <z:language>eng</z:language>
+        <z:libraryCatalog>PubMed</z:libraryCatalog>
+        <bib:pages>316-320</bib:pages>
+        <z:PMID>17937746</z:PMID>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0105-1873">
+        <prism:volume>57</prism:volume>
+        <dc:title>Contact Dermatitis</dc:title>
+        <dc:identifier>DOI 10.1111/j.1600-0536.2007.01229.x</dc:identifier>
+        <prism:number>5</prism:number>
+        <dcterms:alternative>Contact Dermatitis</dcterms:alternative>
+        <dc:identifier>ISSN 0105-1873</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_6976">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PubMed entry</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://www.ncbi.nlm.nih.gov/pubmed/17937746</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-02-04 09:14:52</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.sciencedirect.com/science/article/pii/S1877032017301094">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1877-0320"/>
+        <dc:publisher>
+            <foaf:Organization>
+                <vcard:adr>
+                    <vcard:Address>
+                       <vcard:locality>Tunisie</vcard:locality>
+                    </vcard:Address>
+                </vcard:adr>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Maoua</foaf:surname>
+                        <foaf:givenName>M.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Kalboussi</foaf:surname>
+                        <foaf:givenName>H.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Aloui</foaf:surname>
+                        <foaf:givenName>A.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Chatti</foaf:surname>
+                        <foaf:givenName>S.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Kacem</foaf:surname>
+                        <foaf:givenName>I.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Guedri</foaf:surname>
+                        <foaf:givenName>S.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Boughattas</foaf:surname>
+                        <foaf:givenName>W.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Brahem</foaf:surname>
+                        <foaf:givenName>A.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>El Maalel</foaf:surname>
+                        <foaf:givenName>O.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Mrizak</foaf:surname>
+                        <foaf:givenName>N.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_6978"/>
+        <dc:title>Épidémiologie des dermatites de contact allergiques professionnelles en Tunisie</dc:title>
+        <dcterms:abstract>Introduction
+Les dermatoses représentent une des premières causes de maladies professionnelles (MP) dans de nombreux pays. La forme pathologique la plus fréquemment déclarée dans les pays industrialisés est la dermatite de contact allergique (DCA). En Tunisie, aucune étude préalable à l’échelle nationale n’avait estimé l’incidence et la prévalence des DCA.
+Méthodes
+Étude épidémiologique rétrospective de l’ensemble des dossiers des patients, exerçant dans le secteur privé, et reconnus porteurs de DCA professionnelle par les trois commissions médicales compétentes de la CNAM en Tunisie durant la période allant de 1er janvier 2002 au 31 décembre 2012.
+Résultats
+Nous avons colligé 315 cas de DCA professionnelles représentant une prévalence de 4 %des maladies professionnelles déclarées durant la même période. L’incidence annuelle des DCA professionnelles a été estimée à 31,65 cas/100 000 travailleurs du secteur privé entre 2002 et 2012. La majorité des travailleurs exerçait dans le secteur de la confection (n=45 soit 14,3 %). Les allergènes les plus retrouvés à la batterie standard européenne étaient le bichromate de potassium dans 27,3 % des cas (soit n=86), le chlorure de cobalt dans 18,7 % des cas (soit n=59) et le sulfate de nickel dans 15,2 % (n=48).
+Discussion
+L’incidence des DCA en Tunisie est similaires aux données européennes. Bien que le secteur du BTP soit souvent incriminé dans la littérature, certaines activités, particulièrement la coiffure et la santé, figurant parmi les secteurs les plus à risque dans le monde, n’ont pas été fréquemment impliqués dans notre étude.
+Conclusion
+Les dermatites de contact allergiques professionnelles restent responsables d’handicaps professionnels et sociaux considérables nécessitant le respect rigoureux des règles et des moyens préventifs afin de réduire leurs répercussions.</dcterms:abstract>
+        <dc:date>2017</dc:date>
+        <z:libraryCatalog>ScienceDirect</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.sciencedirect.com/science/article/pii/S1877032017301094</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-02-04 09:43:41</dcterms:dateSubmitted>
+        <bib:pages>239-240</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1877-0320">
+        <dcterms:isPartOf>
+            <bib:Series>
+                <dc:title>12ème Congrès Francophone d'Allergologie - 25-28 avril 2017 - Paris, Palais des Congrès</dc:title>
+            </bib:Series>
+        </dcterms:isPartOf>
+        <prism:volume>57</prism:volume>
+        <dc:title>Revue Française d'Allergologie</dc:title>
+        <dc:identifier>DOI 10.1016/j.reval.2017.02.074</dc:identifier>
+        <prism:number>3</prism:number>
+        <dcterms:alternative>Revue Française d'Allergologie</dcterms:alternative>
+        <dc:identifier>ISSN 1877-0320</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_6978">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>ScienceDirect Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.sciencedirect.com/science/article/pii/S1877032017301094</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-02-04 09:43:50</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_6979">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1557-9859"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Chan</foaf:surname>
+                        <foaf:givenName>Cynthia X.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Zug</foaf:surname>
+                        <foaf:givenName>Kathryn A.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_6980"/>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Humans</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Middle Aged</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Aged</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Child</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Quality of Life</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Child, Preschool</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Infant</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Adrenal Cortex Hormones</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Allergic contact dermatitis</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Contact dermatitis</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Dermatitis, Allergic Contact</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Patch Tests</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Administration, Topical</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Asteatotic</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Atopic dermatitis</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Biological Products</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Boron Compounds</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Bridged Bicyclo Compounds, Heterocyclic</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Calcineurin Inhibitors</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Dermatitis</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Dermatitis, Atopic</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Diagnosis, Differential</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Eczema</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Irritant contact dermatitis</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Phototherapy</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Diagnosis and Management of Dermatitis, Including Atopic, Contact, and Hand Eczemas</dc:title>
+        <dcterms:abstract>This is a comprehensive and current guide for the diagnosis, differential diagnosis, treatment, and management of eczematous dermatitis, with a focus on atopic dermatitis, irritant and allergic contact dermatitis, hand dermatitis including recurrent vesicular and hyperkeratotic types, asteatotic dermatitis, and nummular or discoid dermatitis. Diagnostic options highlighted are clinical history, physical examination, and patch testing. Therapeutic options highlighted are moisturizers, topical corticosteroids, topical calcineurin inhibitors, crisaborole, phototherapy, and systemic medications including biologics.</dcterms:abstract>
+        <dc:date>2021-07</dc:date>
+        <z:language>eng</z:language>
+        <z:libraryCatalog>PubMed</z:libraryCatalog>
+        <bib:pages>611-626</bib:pages>
+        <z:PMID>34059241</z:PMID>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1557-9859">
+        <prism:volume>105</prism:volume>
+        <dc:title>The Medical Clinics of North America</dc:title>
+        <dc:identifier>DOI 10.1016/j.mcna.2021.04.003</dc:identifier>
+        <prism:number>4</prism:number>
+        <dcterms:alternative>Med Clin North Am</dcterms:alternative>
+        <dc:identifier>ISSN 1557-9859</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_6980">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PubMed entry</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://www.ncbi.nlm.nih.gov/pubmed/34059241</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-02-04 10:07:26</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_6981">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1879-0542"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Yang Yan</foaf:surname>
+                        <foaf:givenName>Yan</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sun</foaf:surname>
+                        <foaf:givenName>Jianmei</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>You</foaf:surname>
+                        <foaf:givenName>Huan</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sun</foaf:surname>
+                        <foaf:givenName>Yuling</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Song</foaf:surname>
+                        <foaf:givenName>Yizhi</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Shen</foaf:surname>
+                        <foaf:givenName>Zhouyang</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Liu</foaf:surname>
+                        <foaf:givenName>Tongtong</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Guan</foaf:surname>
+                        <foaf:givenName>Donglang</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Zhou</foaf:surname>
+                        <foaf:givenName>Yuan</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Cheng</foaf:surname>
+                        <foaf:givenName>Shuo</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Wang</foaf:surname>
+                        <foaf:givenName>Changming</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Yu</foaf:surname>
+                        <foaf:givenName>Guang</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Zhu</foaf:surname>
+                        <foaf:givenName>Chan</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Tang</foaf:surname>
+                        <foaf:givenName>Zongxiang</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_6982"/>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Humans</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Animals</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Allergic contact dermatitis</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Dermatitis, Allergic Contact</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Aloe-emodin</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Anthraquinones</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Cell Degranulation</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Cytokines</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Disease Models, Animal</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Inflammation Mediators</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Keratinocytes</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Mast cell</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Mast Cells</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Mice</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Mice, Inbred BALB C</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Pruritus</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Urushiol</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Aloe-emodin relieves allergic contact dermatitis pruritus by inhibiting mast cell degranulation</dc:title>
+        <dcterms:abstract>Urushiol-induced allergic contact dermatitis (ACD) is a chronic inflammatory skin disease in which skin barrier dysfunction leads to pruritus and eczematous lesions. ACD is triggered by immune imbalance. Aloe emodin is an anthraquinone derivative extracted from rhubarb, aloe and other traditional Chinese medicines. It has a wide range of pharmacological effects, including anti-inflammatory, anti-tumor, and anti-allergic effects. The purpose of our study was to demonstrate the effectiveness of aloe-emodin on urushiol-induced acute pruritus and allergic contact dermatitis. The results showed that urushiol could stimulate keratinocytes to release chemokines CXCL1, CXCL2, CCL2, TSLP, and TNF-α, which recruit or activate mast cells. Aloe-emodin treatment inhibited inflammatory-response-induced mast cell degranulation in skin lesions and suppressed the expression of inflammatory cytokines, such as interleukin-4, and interleukin-6. Therefore, the results indicate that aloe-emodin can improve urushiol-induced acute pruritus and allergic contact dermatitis in mice by inhibiting mast cell degranulation.</dcterms:abstract>
+        <dc:date>2024-12</dc:date>
+        <z:language>eng</z:language>
+        <z:libraryCatalog>PubMed</z:libraryCatalog>
+        <bib:pages>106902</bib:pages>
+        <z:PMID>39181335</z:PMID>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1879-0542">
+        <prism:volume>270</prism:volume>
+        <dc:title>Immunology Letters</dc:title>
+        <dc:identifier>DOI 10.1016/j.imlet.2024.106902</dc:identifier>
+        <dcterms:alternative>Immunol Lett</dcterms:alternative>
+        <dc:identifier>ISSN 1879-0542</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_6982">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PubMed entry</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://www.ncbi.nlm.nih.gov/pubmed/39181335</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-02-04 10:12:02</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_6983">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1420-3049"/>
+        <dc:publisher>
+            <foaf:Organization>
+                <vcard:adr>
+                    <vcard:Address>
+                       <vcard:locality>Basel, Switzerland</vcard:locality>
+                    </vcard:Address>
+                </vcard:adr>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Yang Ruiying</foaf:surname>
+                        <foaf:givenName>Ruiying</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Yang</foaf:surname>
+                        <foaf:givenName>Jicheng</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>He</foaf:surname>
+                        <foaf:givenName>Gaiying</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Zhang</foaf:surname>
+                        <foaf:givenName>Yusheng</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Jiang</foaf:surname>
+                        <foaf:givenName>Xue</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Wang</foaf:surname>
+                        <foaf:givenName>Jiyong</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Yang</foaf:surname>
+                        <foaf:givenName>Hongjun</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Shang</foaf:surname>
+                        <foaf:givenName>Chengxiang</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_6984"/>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Skin</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Male</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Animals</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Disease Models, Animal</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Mice</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Claudin-1</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>cornified envelope</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Filaggrin Proteins</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Flowers</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Occludin</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Paeonia</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>peony flower extract</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Plant Extracts</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Protective Agents</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>proteomics</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Proteomics</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>skin barrier</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>tight junctions</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Tight Junctions</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Water Loss, Insensible</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Protective Effect of Peony (Paeonia ostii) Flower Extract Against Tape Stripping-Induced Skin Barrier Impairment in Mice</dc:title>
+        <dcterms:abstract>Background: Skin barrier dysfunction leads to increased transepidermal water loss (TEWL), inflammation, and compromised skin protection. While Paeonia ostii (peony) flowers are recognized in traditional Chinese medicine for their reducing melanin synthesis, anti-inflammatory, and anti-aging effects, their role in repairing skin barrier damage has not been fully explored. Methods: We investigated the therapeutic potential of peony flower extract (PFE) in the tape-stripping-induced mouse model with skin barrier damage. Skin surface imaging, hydration measurements, H&amp;E, proteomics, qPCR, and immunofluorescence were applied to clarify the potential mechanism of PFE in attenuating skin barrier impairment. Results: PFE significantly reduced erythema, TEWL, and edema while restoring epidermal architecture. Proteomics analysis identified cornified envelope formation and tight junction assembly as essential mechanisms in skin barrier repair. It increased the expression of key skin barrier proteins, including filaggrin (Flg), involucrin (Ivl), loricrin (Lor), claudin-1 (Cldn1), tight junction protein 1 (Tjp1), and occludin (Ocln). Conclusions: This study demonstrates that PFE restores skin barrier integrity by upregulating key structural proteins within the cornified envelope and tight junction. These findings suggest that PFE is a promising therapeutic candidate for skin barrier repair, with high potential in translational medicine applications.</dcterms:abstract>
+        <dc:date>2025-12-24</dc:date>
+        <z:language>eng</z:language>
+        <z:libraryCatalog>PubMed</z:libraryCatalog>
+        <bib:pages>62</bib:pages>
+        <z:PMID>41515359</z:PMID>
+        <z:PMCID>PMC12786706</z:PMCID>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1420-3049">
+        <prism:volume>31</prism:volume>
+        <dc:title>Molecules</dc:title>
+        <dc:identifier>DOI 10.3390/molecules31010062</dc:identifier>
+        <prism:number>1</prism:number>
+        <dcterms:alternative>Molecules</dcterms:alternative>
+        <dc:identifier>ISSN 1420-3049</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_6984">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PubMed entry</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://www.ncbi.nlm.nih.gov/pubmed/41515359</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-02-04 10:12:45</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://doi.org/10.1080/01436590410001678915">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0143-6597"/>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>Routledge</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Briggs</foaf:surname>
+                        <foaf:givenName>John</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sharp</foaf:surname>
+                        <foaf:givenName>Joanne</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_6986"/>
+        <dc:title>Indigenous knowledges and development: a postcolonial caution</dc:title>
+        <dcterms:abstract>As a result of the failure of formal top‐down development, there has recently been increased interest in the possibilities of drawing upon the indigenous knowledges of those in the communities involved, in an attempt to produce more effective development strategies. The concept of indigenous knowledge calls for the inclusion of local voices and priorities, and promises empowerment through ownership of the process. However, there has been little critical examination of the ways in which indigenous knowledges have been included in the development process. Drawing upon postcolonial theory, this article suggests that indigenous knowledges are often drawn into development by both theorists and development institutions in a very limited way, failing to engage with other ways of perceiving development, and thus missing the possibility of devising more challenging alternatives.</dcterms:abstract>
+        <dc:date>2004-05-01</dc:date>
+        <z:shortTitle>Indigenous knowledges and development</z:shortTitle>
+        <z:libraryCatalog>Taylor and Francis+NEJM</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://doi.org/10.1080/01436590410001678915</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-02-04 10:27:03</dcterms:dateSubmitted>
+        <dc:description>_eprint: https://doi.org/10.1080/01436590410001678915</dc:description>
+        <bib:pages>661-676</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0143-6597">
+        <prism:volume>25</prism:volume>
+        <dc:title>Third World Quarterly</dc:title>
+        <dc:identifier>DOI 10.1080/01436590410001678915</dc:identifier>
+        <prism:number>4</prism:number>
+        <dc:identifier>ISSN 0143-6597</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_6986">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>Version acceptée</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://eprints.gla.ac.uk/1095/1/1095..pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-02-04 10:27:08</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_6987">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1878-7541"/>
+        <dc:publisher>
+            <foaf:Organization>
+                <vcard:adr>
+                    <vcard:Address>
+                       <vcard:locality>New York, N.Y.</vcard:locality>
+                    </vcard:Address>
+                </vcard:adr>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Tassell-Matamua</foaf:surname>
+                        <foaf:givenName>Natasha</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_6988"/>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Humans</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Health Knowledge, Attitudes, Practice</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Health Services, Indigenous</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Indigenous Peoples</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Integrative Medicine</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Medicine, Traditional</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Indigenous knowledges. What they are and why they matter</dc:title>
+        <dcterms:abstract>Indigenous Insights aims to shed light on Indigenous knowledges by addressing some key issues that surround them and explain why and how they are not simply applicable to Indigenous peoples, but have relevance and importance to integrative health and healing for all peoples.</dcterms:abstract>
+        <dc:date>2025</dc:date>
+        <z:language>eng</z:language>
+        <z:libraryCatalog>PubMed</z:libraryCatalog>
+        <bib:pages>103144</bib:pages>
+        <z:PMID>40088730</z:PMID>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1878-7541">
+        <prism:volume>21</prism:volume>
+        <dc:title>Explore</dc:title>
+        <dc:identifier>DOI 10.1016/j.explore.2025.103144</dc:identifier>
+        <prism:number>3</prism:number>
+        <dcterms:alternative>Explore (NY)</dcterms:alternative>
+        <dc:identifier>ISSN 1878-7541</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_6988">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PubMed entry</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://www.ncbi.nlm.nih.gov/pubmed/40088730</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-02-04 10:32:32</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Document rdf:about="https://www.cnsc-ccsn.gc.ca/fra/indigenous-relations/indigenous-knowledge-policy-framework/#sec1">
+        <z:itemType>webpage</z:itemType>
+        <dcterms:isPartOf>
+           <z:Website></z:Website>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Commission canadienne de sûreté</foaf:surname>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Savoir autochtone</dc:title>
+        <dcterms:abstract>Le cadre explique comment la CCSN reconnaît, respecte et prend en compte le savoir autochtone avec la science dans les examens, décisions et activités de mobilisation.</dcterms:abstract>
+        <dc:date>2025-11-06</dc:date>
+        <z:language>fra</z:language>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.cnsc-ccsn.gc.ca/fra/indigenous-relations/indigenous-knowledge-policy-framework/#sec1</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-02-04 10:37:07</dcterms:dateSubmitted>
+        <dc:description>Last Modified: 2025-11-06</dc:description>
+    </bib:Document>
+    <bib:Article rdf:about="https://www.sciencedirect.com/science/article/pii/S0335745797800603">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>37</prism:volume>
+                <dc:title>Revue Française d'Allergologie et d'Immunologie Clinique</dc:title>
+                <dc:identifier>DOI 10.1016/S0335-7457(97)80060-3</dc:identifier>
+                <prism:number>5</prism:number>
+                <dcterms:alternative>Revue Française d'Allergologie et d'Immunologie Clinique</dcterms:alternative>
+                <dc:identifier>ISSN 0335-7457</dc:identifier>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Cleenewerck</foaf:surname>
+                        <foaf:givenName>M. B.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Contact dermatitis</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Allergènes d'actualité</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Allergic</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Current allergens</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Dermatoses allergiques de contact</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Dermatoses professionnelles</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Occupational</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Les dermatoses professionnelles allergiques : actualités</dc:title>
+        <dcterms:abstract>Résumé
+Les « Dermatoses professionnelles allergiques « constituent un sujet d'actualité en évolution constante. Si quelques aspects cliniques nouveaux ont été décrits au cours de ces dernières années, ce sont surtout les allergènes d'actualité qui retiendront ici l'attention, même s'ils ne peuvent pas tous être relatés de manière exhaustive. L'importance toujours croissante des matières plastiques (résines époxydiques, acryliques…) est soulignée. Les observations de sensibilisation cutanée de contact aux acrylates chez les dentistes (prothésistes) et chez les imprimeurs (offset, sérigraphie) sont de plus en plus fréquentes et risquent de se multiplier à l'avenir. Si les ingrédients de la vulcanisation du caoutchouc demeurent toujours à l'origine d'eczémas allergiques de contact, le latex (caoutchouc naturel) est devenu un allergène « vedette « (sensibilisations de type I et de type IV possibles). D'autres protéines que celles du latex peuvent aussi constituer des allergènes d'actualité (par exemple : l'alpha-amylase, chez les boulangers). En dehors des métaux sensibilisants connus de longue date comme le nickel, le chrome…, le palladium et l'or sont cités dans les publications de ces dernières années. Quelques exemples de dermatites allergiques actuelles dues à des détergents ou à des désinfectants sont donnés. Parmi les conservateurs, les isothiazolinones constituent des allergènes « à la mode «. Le rôle de l'Euxyl K400 et des sulfites est également à retenir. Le monothioglycolate de glycérol (permanentes acides) et la PPD et ses dérivés (teintures capillaires)… s'avèrent des allergènes de première importance chez les coiffeurs. De nouvelles dermites allergiques de contact aux médicaments sont décrites parmi le personnel soignant. Quelques allergies cutanées professionnelles de contact aux végétaux (lactones sesquiterpéniques), aux bois tropicaux et aux pesticides sont rapportées. Les aspects préventifs et médico-légaux n'ont pas pu être abordés dans cet article.
+Summary
+« Allergic occupational dermatoses « is a constantly evolving topical subject. Several new clinical aspects have been described over recent years, but this article is particularly concerned with current allergens, although they cannot all be described in detail. The ever-increasing importance of plastics (epoxide, acrylic resins, etc.) is emphasized. Cases of contact cutaneous sensitisation to acrylates in dentists (dental technicians) and printers (offset, serigraphy) are increasingly frequent and are likely to become even more frequent in the future. Although the ingredients of vulcanisation of rubber continue to induce allergic contact eczema, latex (natural rubber) has become a « star « allergen (type I and type IV sensitisations are possible). Proteins other than those of latex can also constitute allergens (for example: alpha-amylase in bakers). Apart from sensitizing metals, which have been known for a long time, such as nickel, chromium, etc., palladium and gold have also benn reported in the literature over recent years. Several examples of current forms of allergic dermatitis due to detergents or disinfectants are presented. Isothiazolinones constitute « fashionable « allergens among preservatives. The role of Euxyl K400 and sulphites must also be taken into account. Glycerol monothioglycolate (acid permanents) and PPD and its derivatives (hair colours) are very important allergens in hairdressers. New forms of contact allergic dermatitis to drugs have been described among nursing staff. Several occupational cutaneous contact allergies to plants (sesquiterpenic lactones), tropical woods and pesticides have been reported. Preventive and legal medical aspects are not discussed in this article.</dcterms:abstract>
+        <dc:date>1997-09-01</dc:date>
+        <z:shortTitle>Les dermatoses professionnelles allergiques</z:shortTitle>
+        <z:libraryCatalog>ScienceDirect</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.sciencedirect.com/science/article/pii/S0335745797800603</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-02-04 10:40:34</dcterms:dateSubmitted>
+        <bib:pages>617-633</bib:pages>
+    </bib:Article>
+    <bib:Article rdf:about="https://www.sciencedirect.com/science/article/pii/S1877032024001428">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dcterms:isPartOf>
+                    <bib:Series>
+                        <dc:title>19ème Congrès Francophone d'Allergologie</dc:title>
+                    </bib:Series>
+                </dcterms:isPartOf>
+                <prism:volume>64</prism:volume>
+                <dc:title>Revue Française d'Allergologie</dc:title>
+                <dc:identifier>DOI 10.1016/j.reval.2024.103922</dc:identifier>
+                <prism:number>1</prism:number>
+                <dcterms:alternative>Revue Française d'Allergologie</dcterms:alternative>
+                <dc:identifier>ISSN 1877-0320</dc:identifier>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Penven</foaf:surname>
+                        <foaf:givenName>E.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Grandemange</foaf:surname>
+                        <foaf:givenName>A.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Bursztejn</foaf:surname>
+                        <foaf:givenName>A. C.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Thaon</foaf:surname>
+                        <foaf:givenName>I.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Cas groupés de dermatoses de contact allergiques en milieu de travail : attention aux origines multiples</dc:title>
+        <dcterms:abstract>Introduction (contexte de la recherche)
+Les dermatoses de contact sont des affections fréquentes en milieu de travail. Il est pourtant souvent difficile de déterminer le ou les facteurs professionnels qui en sont à l’origine. Or, la connaissance de ces facteurs joue un rôle déterminant dans le devenir médico-professionnel des patients. Un médecin du travail, ayant été alerté sur plusieurs cas de dermatoses des mains chez les salariés d’une même ligne de montage, a entrepris des investigations, en collaboration avec le centre de consultation de pathologies professionnelles de sa région.
+Objectif
+Identifier les allergènes et irritants en cause dans une série de dermatoses des mains dans un atelier de montage de pièces automobiles.
+Méthodes
+L’équipe de santé au travail a identifié les salariés rapportant une dermatose des mains, adressé par la suite en consultation de dermato-allergologie professionnelle pour évaluation clinique et bilan diagnostique. En parallèle, elle a mené une étude approfondie de leur environnement de travail afin d’identifier l’ensemble des allergènes et irritants potentiellement impliqués.
+Résultats
+Six des 36 salariés de cette ligne présentaient des lésions eczématiformes au niveau des mains, évoluant depuis 1 à 24 mois. L’étude de leur poste de travail a mis en évidence plusieurs sources d’irritation (chimiques et mécaniques) et de sensibilisation cutanée, ce qui a permis de guider la réalisation du bilan allergologique. Lors des tests épicutanés, tous les salariés ont présenté au moins une réaction positive vis-à-vis d’un allergène de contact présent dans leur environnement de travail, avec des sensibilisations multiples dans la moitié des cas. Quatre salariés étaient sensibilisés aux méthacrylates présents dans une colle, 4 étaient sensibilisés à des sels métalliques (nickel et/ou cobalt), 1 était sensibilisé à la méthylizothiazolinone entrant dans la composition d’un savon professionnel.
+Conclusions
+Même en cas de survenue de cas groupés de dermatose de contact, il convient de rechercher de façon exhaustive l’ensemble des facteurs (irritants et allergènes) présents dans l’environnement de travail, pour proposer des mesures de prévention individualisées et favoriser le maintien en emploi de chaque salarié.</dcterms:abstract>
+        <dc:date>2024</dc:date>
+        <z:shortTitle>Cas groupés de dermatoses de contact allergiques en milieu de travail</z:shortTitle>
+        <z:libraryCatalog>ScienceDirect</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.sciencedirect.com/science/article/pii/S1877032024001428</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-02-04 10:41:05</dcterms:dateSubmitted>
+        <bib:pages>103922</bib:pages>
+    </bib:Article>
+    <bib:Article rdf:about="#item_6992">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>2</prism:volume>
+                <dc:title>Anthropologie et sociétés</dc:title>
+                <prism:number>3</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Genest</foaf:surname>
+                        <foaf:givenName>Serge</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Introduction à l'ethnomédecine : essai de synthèse</dc:title>
+        <dc:date>1978</dc:date>
+        <bib:pages>5-28</bib:pages>
+    </bib:Article>
+</rdf:RDF>
